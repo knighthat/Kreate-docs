@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /webhook
+Disallow: /api
 
 Sitemap: https://kreate.knighthat.me/sitemap.xml

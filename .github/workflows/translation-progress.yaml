@@ -29,6 +29,8 @@ jobs:
       - name: Install dependencies
         run: |
           pip install pillow
+
+          sudo apt-get update
           sudo apt-get install -y --no-install-recommends fonts-noto-core
 
       - name: Render chart
@@ -38,6 +40,6 @@ jobs:
       - name: Post to Discord
         run: |
           curl -sf \
-            -F 'payload_json={"embeds":[{"title":"Translation progress","color":9321923,"image":{"url":"attachment://chart.png"}}]}' \
+            -F 'payload_json={"embeds":[{"title":"Translation progress","color":9321923,"image":{"url":"attachment://chart.png"}}],"components":[{"type":1,"components":[{"type":2,"style":5,"label":"Translate","url":"https://translate.kreate.knighthat.me"}]}]}' \
             -F 'files[0]=@chart.png' \
-            "$DISCORD_WEBHOOK_CROWDIN"
+            "$DISCORD_WEBHOOK_CROWDIN?with_components=true"

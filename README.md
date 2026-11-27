@@ -1,6 +1,5 @@
 Knowledge base of the [Kreate](https://github.com/knighthat/Kreate) project
 
-
 # License
 
 > See LICENSE.md for more details
@@ -18,3 +17,11 @@ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
 GNU Affero General Public License for more details.
 
 You should have received a copy of the GNU Affero General Public License
+
+# 🤖 AI Usage Disclosure
+
+> This app is built with the assistance of Artificial Intelligence (AI).
+
+For this project, AI is used primarily to write doc templates, adapt React
+componetns from [ReactBits](https://reactbits.dev/get-started/index),
+and polish documentation (e.g., grammar correction and phrasing).

@@ -40,8 +40,11 @@ The row says *The session ended, tap to sign in again*. Your liked songs stay li
 
 ## Some songs disappeared from my lists
 
-They may be **disliked**. Disliked songs are hidden everywhere; see **Account → Disliked**, or turn
-on **Show disliked** in the Songs tab's sheet.
+They may be **disliked**. Disliked songs are hidden everywhere; see **Account → Disliked**, or tap
+the red **Disliked** chip in the Songs tab's sheet.
+
+A search or a [chip](../library/home.md#chips) may also be narrowing the list: empty the search
+bar, and look in the sheet for a selected or excluded (red) chip.
 
 ## Kreate takes too much room
 

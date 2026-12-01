@@ -31,12 +31,17 @@ years. Each group's header shows how many songs and how much time it holds, plus
 
 The settings button opens a sheet:
 
-- **Play all**, **Play next**, **Add to queue**, **Shuffle**
-- **Clear history**: asks first. With filters on, only the plays shown are removed.
-- **Source** chips
+- **Play**, **Add next**, **Add last**, **Shuffle**
+- **Source** chips, which can [show or exclude](../library/home.md#source-chips) a source
 - **Date range**: presets (Today, Last 7 days, Last 30 days, This year, All time) or any range
   from the calendar
 
 Filters apply at once and reset when you leave the page.
 
+To forget every play, use **Settings → Data → Database →
+[Clear listening history](../reference/reset-and-cleanup.md#database)**.
+
 Files opened from other apps aren't recorded.
+
+History stays on your device. To also keep one online, see
+[ListenBrainz](../integrations/listenbrainz.md).

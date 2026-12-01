@@ -6,16 +6,16 @@ description: "Search your library, YouTube Music or your server, with suggestion
 ---
 
 Search looks in **one source at a time**: your library, YouTube Music or your OpenSubsonic server.
-The hint in the search field says which one (*Search your library*, *Search YouTube Music*…).
+The hint in the search field says which one (*Search your library*, *Search YouTube Music*…). The
+search button sits at the end of the field.
 
-## Choosing what to search
+## Choosing where to search
 
-The settings button opens a sheet:
+A row of chips above the search field picks the source: **On device** (your library),
+**YouTube Music** and your server, under its name (for example *Navidrome*). The server's chip
+shows while its source is on. Swipe the row if it doesn't fit. Kreate remembers the last source.
 
-- **Source**: slide between **Local** (your library), **YouTube Music** and **OpenSubsonic**.
-  OpenSubsonic is offered while its source is on. Kreate remembers the last source.
-- **Look for**: chips for **Songs**, **Albums**, **Artists** and **Playlists**. Results open on
-  the first kind you chose.
+The mini player is hidden on this screen to make room for the chips.
 
 ## While typing
 
@@ -31,7 +31,8 @@ The settings button opens a sheet:
 
 ## Results
 
-Results have a tab per kind. Open an album, artist or playlist, or long press for its menu.
+Results have a tab per kind (**Songs**, **Albums**, **Artists**, **Playlists**) and open on
+**Songs**. Open an album, artist or playlist, or long press for its menu.
 
 Tapping a song in the results plays it; with **Settings → Player → Queue → Radio from search** on,
 it starts a radio of songs like it.

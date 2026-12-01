@@ -18,8 +18,9 @@ Kreate has three sources:
 Everything you keep, from any source, lands in the same library. A song from YouTube Music and a
 song from your server can sit in the same playlist, the same queue and the same statistics.
 
-Every item shows a **source badge**, and most lists have **source chips** to show only some
-sources.
+Every item shows a **source badge**, and many lists have
+[source chips](../library/home.md#source-chips) in their sheet, to show only some sources or to
+exclude some.
 
 ## What gets stored
 

@@ -14,10 +14,12 @@ Every settings page and what's on it; tap a section to read about it. Settings b
 
 | Section | Settings |
 |---------|----------|
+| [Updates](../../Installation/updating.md) *(shared)* | Auto update mode, Update channel (Patreon build), Check for update (GitHub and Patreon builds) |
 | [Library](../sources/local-files.md) | Scan local media, Loudness analyzer, Scan interval |
 | [Navigation](../customization/behavior.md#navigation) | Exit on back, Confirm exit, Open player from notification |
 | [Albums / Artists / Playlists](../customization/behavior.md#page-buttons) | Page button, First button, Second button |
 | [Picture in picture](../playback/picture-in-picture.md) | Picture in picture, Text size |
+| [Privacy](../customization/behavior.md#privacy) | Screenshot sensitive data |
 | [Logging](./logs-and-crashes.md) *(shared)* | Log level, Rollover size, Keep, Delete crash logs after, Export, Copy |
 
 ## Data
@@ -37,7 +39,7 @@ Every settings page and what's on it; tap a section to read about it. Settings b
 
 | Section | Settings |
 |---------|----------|
-| [Queue](../playback/playback-settings.md#queue) | Radio from Songs, Radio from search, Keep the queue, Save interval, Load the next song ahead, When a song fails, Give up loading after |
+| [Queue](../playback/playback-settings.md#queue) | Radio from Songs, Radio from search, Keep the queue, Fetch more songs, Save interval, When a song fails, Give up loading after |
 | [Sound](../playback/loudness.md) | Even out loudness, Target loudness |
 | [Buffering](../playback/playback-settings.md#buffering) | Load ahead, Load before playing, Keep what was played |
 | [Sleep timer](../playback/sleep-timer.md#settings) | Remove button, Add button |
@@ -66,7 +68,7 @@ Every settings page and what's on it; tap a section to read about it. Settings b
 | [Requests](../sources/proxy.md) | Connect timeout, Read timeout, Retries |
 | [Proxy](../sources/proxy.md#proxy) | Use a proxy, Server |
 | Sources | Configure YouTube Music, Configure OpenSubsonic |
-| Integrations | [Configure Discord](../integrations/discord.md), [Recognize songs with Shazam](../library/song-recognition.md#settings) (not in the FOSS build) |
+| Integrations | [Configure Discord](../integrations/discord.md) (not in the FOSS build), [Configure ListenBrainz](../integrations/listenbrainz.md), [Configure Patreon](../../Installation/updating.md#patreon-build) (Patreon build), [Recognize songs with Shazam](../library/song-recognition.md#settings) (not in the FOSS build) |
 
 ### Configure YouTube Music
 
@@ -78,12 +80,19 @@ See [YouTube Music](../sources/youtube-music.md).
 ### Configure Discord
 
 Show activity on Discord, Sign in, YouTube Music / OpenSubsonic / On device switches, Uploaded
-covers: Largest cover, On Wi-Fi / On mobile data. See [Discord](../integrations/discord.md).
+covers: Largest cover, On Wi-Fi / On mobile data, Show private playlists. See
+[Discord](../integrations/discord.md).
+
+### Configure ListenBrainz
+
+Send listens to ListenBrainz, Sign in, Unsent listens, YouTube Music / OpenSubsonic / On device
+switches. See [ListenBrainz](../integrations/listenbrainz.md).
 
 ### Configure OpenSubsonic
 
 Main switch, Sign in (server address, password or API key), Allow self-signed certificate, Server
-library sync, Direct play, quality On Wi-Fi / On mobile data, ReplayGain reference, Proxy.
+library sync, Direct play, quality On Wi-Fi / On mobile data, ReplayGain reference, Report plays
+to the server, Proxy.
 See [OpenSubsonic servers](../sources/opensubsonic.md).
 
 ## Backup
@@ -100,7 +109,7 @@ it out of everything. See [Reset and clean up](./reset-and-cleanup.md#reset-to-d
 
 *Version, license and the open source libraries used.*
 
-- **Version**
+- **Version**: tap it to read what's new in your version
 - **License**: GNU General Public License v3.0 or later
 - **Open source licenses**: every library the app is built with, searchable, with each license's
   text

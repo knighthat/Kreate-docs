@@ -1,7 +1,7 @@
 ---
 id: how-to-make-a-good-issue-ticket
 title: How to make a good issue ticket
-description: "What to check before reporting a bug and how to fill out each part of the issue form so it gets fixed faster."
+description: "What to check before reporting a bug, which issue form to pick and how to fill it out so it gets fixed faster."
 slug: /docs/faq/how-to-make-a-good-issue-ticket
 ---
 
@@ -27,6 +27,16 @@ don't play when offline.
 In most cases, this is not Kreate's fault. Please read [playback stops halfway through](/docs/faq/playback-stops-halfway-through)
 if you're experiencing similar problems mentioned above.
 
+### Update the app
+
+Your issue could be fixed in a recent version. Check the latest one on GitHub's
+[releases](https://github.com/knighthat/Kreate/releases/latest) page and
+[update](/docs/updating), or wait if your distribution platform hasn't shipped it yet.
+
+If you're already on the latest version, install it again: some problems come from an installation
+or update that went wrong. Install the same APK on top, or remove the app and install it fresh
+([back up](/docs/features/backup/backup-and-restore) first).
+
 ### Check issue page for similar issues
 
 The reason why issues mentioned in [read articles about common issues/misconceptions](#read-articles-about-common-issuesmisconceptions)
@@ -43,6 +53,29 @@ to handle.
 The more time a dev has to spend on ticket, the less time
 he/she has to spend on development.
 :::
+
+Every form asks you to confirm that you searched the
+[existing issues](https://github.com/knighthat/Kreate/issues?q=is%3Aissue).
+
+## 🗂️ Picking a form
+
+**Settings → About → Report issue** opens the issue tracker. Pick the form that fits:
+
+| Form | For |
+| - | - |
+| 🐛 **Bug report** | Something in the app doesn't work the way it should |
+| 💥 **Crash report** | The app closed and showed the *Kreate stopped* screen |
+| 🎵 **Playback or source issue** | A song won't play, plays the wrong song or stops, or a source won't load |
+| 🛠️ **Feature request** | A new feature, a change to an existing one, or a design |
+| 📦 **Distribution issue** | For distributors only (F-Droid, IzzyOnDroid…) |
+
+Some things belong elsewhere:
+
+- **Translations** (wrong or missing texts, a new language):
+  [Crowdin](https://translate.kreate.knighthat.me/project/kreate)
+- **Mistakes or gaps in these docs**:
+  [Kreate-docs](https://github.com/knighthat/Kreate-docs)
+- **Questions and help**: the [Discord server](https://discord.gg/WYr9ZgJzpx)
 
 ## 📝 Filling out the form
 
@@ -67,15 +100,9 @@ something like `App crashes when I select a song`.
   `Crash`, `Bug`, `I don't know`, `alskdhj`, or any meaningless sentences.
 </div>
 
-### Version of Kreate
+### Kreate version
 
-This is **the current version of Kreate**, you can find this in **Settings** > **About**
-
-![Version in About](./img/settings-about.webp)
-
-> For example, in this picture, the current version is `v1.8.2`
-> Yours may be different, such as `v1.8.2-f`, `v1.8.2-fdroid`, etc.\
-> **_Please make sure to write everything, not just the numbers._**
+**Settings → About → Version**. Copy it as shown, for example `3.0.0+github`.
 
 :::tip[Why is it important?]
 Specifying the version lets the devs know when the first problem as reported.
@@ -90,56 +117,22 @@ Naming it `latest` or `newest` doesn't help, which will result in
 your ticket being closed without notice.
 :::
 
-### Android version
+### Where you got the app
 
-This is the version of Android Kreate's running on when the issue occurs.
+GitHub, F-Droid / IzzyOnDroid (the FOSS build), Patreon, or other.
 
-Kreate supports a wide range of Android devices, some features use different
-algorithm for backward compatibility. If you specify incorrect version,
-tests will be done incorrectly, results in unwanted outcomes.
+### Android version and device
 
-> You can find your Android version in your **System Settings** > **About phone** > **Android version**.
-
+Your Android version is in your **System Settings** > **About phone** > **Android version**. See
 Google's [Check & update your Android version](https://support.google.com/android/answer/7680439?hl=en).
 
-> If you don't see your Android version on the list,
-> please choose `Other` and specify it in [Other Android versions](#other-android-versions) section.
+For the device, give the maker and model, plus the system if it's not the maker's own (for example
+LineageOS or GrapheneOS).
 
-### Other Android versions
-
-If you can replicate this issue on multiple devices with different Android versions,
-or when you chose `Other` in [Android version](#android-version), please specify all
-of them here.
-
-:::tip
-This section is **optional**
-:::
-
-### TODOs before submitting a ticket
-
-Just like [TODOs](#-todos), there are things needed to be done beforehand.
-
-- **Update my app to latest version**: Your issue could be fixed in recent version.
-  Check latest on our GitHub's [releases](https://github.com/knighthat/Kreate/releases/latest) page.
-  If versions are mismatch, please promptly update your app, or wait if your distribution platform
-  to ship new update.
-- **(If I'm on latest version) Re-install app**: Some issues occurred during installation/update process,
-  but the crash won't happen until you use the app. This can be solved most of the time by install
-  the same APK on top or just remove and make a fresh install on your phone.
-- **I have checked issue page and there's no problem like mine**:
-  Similar to [Check Issue page for similar issues](#check-issue-page-for-similar-issues)
-
-:::warning
-Checking these boxes means you've done **ALL** of them.
-
-**Failure to fulfil either of them will result in your ticket being closed without notice.**
-:::
-
-### Tell us how to trigger this bug
+### Steps to reproduce
 
 This is where you describe how to you trigger the issue. This is very **_important_**.
-
-This should be 1 line per step. Here's an example:
+Start from a place anyone can start from, with 1 line per step:
 
 ```
 1. Open Kreate
@@ -149,12 +142,24 @@ This should be 1 line per step. Here's an example:
 5. Crash happens
 ```
 
+Then say what you expected and what happened instead.
+
 :::tip
 Provide as much as information you can give. Sometimes the detail is what determines the outcome
 :::
 
+### Playback and source problems
+
+That form also asks which songs it happens with and about your setup:
+
+| Source | The song | Your setup |
+| - | - | - |
+| **YouTube Music** | Its link (`music.youtube.com/watch?v=…`) | Signed in or not, the region set in the app, VPN or proxy |
+| **Server** | Title, artist and file format if you know it | Server and version, reverse proxy or self-signed certificate |
+| **Device** | File format (mp3, flac…) | |
+
 :::warning
-If you have crash log(s), don't paste them here, use [Log(s)](#logs) section instead.
+Leave out addresses, user names and passwords.
 :::
 
 ### Submit a video/picture
@@ -175,31 +180,14 @@ from GitHub for details. TL;DR:
 
 <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/h6fOErvWIGI?si=-APhgt6L2Py3uRQ8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-### Log(s)
+### Logs
 
-You can find and get both `Runtime log` and `Crash log` in **Settings** > **Misc**.
+See [Logs and crash reports](/docs/features/reference/logs-and-crashes).
 
-> Enabling `Runtime log` requires you to restart the app, so you need to reenact the steps to get it logged
-
-Crash log will be presented to you on next start after the crash. You can click on copy icon,
-or `Open issue ticket` to copy the log to your clipboard, the latter option opens issue page
-after copying the log.
-
-Log must be posted as an attachment, or pasted in plain text inside a spoiler (HTML details tag).
-Replace `<Paste your log here>` with your actual log in the example below
-
-```
-<details>
-  <summary>Logs</summary>
-  <Paste your log here>
-</details>
-```
-
-:::tip[Runtime log]
-Runtime log is highly recommended, it contains events happen before, during, and after the crash.
-
-If you have multiple logs, please copy "details" for each log, name them appropriately, make sure they are different from each other
-:::
+- **Bug or playback issue**: set **Log level** to *Debug* under **Settings → General → Logging**
+  and make the problem happen again. Then tap **Copy** and paste the log into the form, or
+  **Export** and attach the zip for a long session.
+- **Crash**: the form needs the whole text from the crash screen, or the exported crash log.
 
 :::warning[Crash log]
 Crash log is mandatory when you open crash report.

@@ -34,7 +34,7 @@ A song playing or paused always wins over the page you're on. Anything else (the
 settings, the app in the background with nothing playing) clears your status.
 
 Items from YouTube Music get a **Play on YouTube Music** or **View on YouTube Music** button, so
-friends can open them. Every status also has a **Get Kreate** button.
+friends can open them (private playlists never do). Every status also has a **Get Kreate** button.
 
 :::tip
 Discord never lets you click the buttons on your own status. Friends can.
@@ -48,6 +48,7 @@ The texts on your status are in English, whatever the app's language.
 |---------|---------|--------------|
 | **Show activity on Discord** | On | Main switch. Off: nothing shows, even while signed in. |
 | **YouTube Music** | On | Its songs, albums, artists, playlists and searches |
+| **Show private playlists** | Off | Off: a private YouTube Music playlist's page shows nothing. On: its name shows, never with a button to open it. |
 | **OpenSubsonic** | On | Its songs and searches |
 | **On device** | On | Its songs and searches |
 

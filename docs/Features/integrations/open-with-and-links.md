@@ -22,6 +22,7 @@ Kreate opens `music.youtube.com` links, and YouTube Music links shared to it as 
 |------|--------------|
 | A song (`/watch`) | Plays and opens the full player |
 | An album, artist or playlist | Opens its page |
+| An album shared as a playlist link (`playlist?list=OLAK5uy_…`) | Opens the album's page |
 
 Anything else shows *Couldn't open this link*.
 

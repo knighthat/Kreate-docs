@@ -15,7 +15,7 @@ description: "Queue, buffering, failure handling, sleep timer and history settin
 | **Radio from search** | Off | The same for songs tapped in search |
 | **Keep the queue** | On | Pick up where you left off after the app closes |
 | **Save interval** | 10 s | How often the position is saved while a song plays |
-| **Load the next song ahead** | 5 s | Loads the first seconds of the next song early, for a quicker start. Off: only load the next song when it starts. |
+| **Fetch more songs** | 5 songs | A [queue that keeps going](./queue.md#queues-that-keep-going) looks for the next songs when this many are left (1 to 20) |
 | **When a song fails** | Try again, then skip | See below |
 | **Give up loading after** | 15 s | How long a song may load without progress before it counts as failed. Off: wait until the network times out. |
 

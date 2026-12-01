@@ -20,14 +20,14 @@ into the top bar.
 - The **page button** before ⋮ plays, shuffles, plays next or adds the album to the queue. Pick
   which under **Settings → General → Albums → Page button** (default Play).
 - **Bookmark** keeps the album: on YouTube Music it's saved to your library (when signed in), on a
-  server it's starred, otherwise it's kept on the device. **Bookmarked only** on the Albums tab
-  shows these.
+  server it's starred, otherwise it's kept on the device. The **Bookmarked** chip on the Albums
+  tab shows these.
 - Tracks are numbered by position.
 
 ### Reordering a device album
 
-Device albums can be put in your own order: ⋮ → **Reorder**, then drag the handles. Long press
-**Reorder** to go back to the album's own order.
+Device albums can be put in your own order: turn on **Reorder** in the ⋮ menu, then drag the
+handles. Long press **Reorder** to go back to the album's own order.
 
 ## Artist page
 
@@ -42,11 +42,11 @@ and, for YouTube Music artists, the monthly audience.
 
 Sections depend on the source: top songs, albums, singles and more. **See more** opens the full
 list. A server artist's **See more** lists every song by the artist; **Play** and **Shuffle** there
-start at once while the rest loads.
+start at once while the rest loads. That list's sheet has **Search bar** and **Download** switches.
 
 - The **page button** before ⋮: **Settings → General → Artists → Page button** (default Play).
 - **Follow**: subscribes on YouTube Music (signed in), stars on a server, otherwise kept on the
-  device. **Followed only** on the Artists tab shows these.
+  device. The **Followed** chip on the Artists tab shows these.
 
 ## Opening animations
 

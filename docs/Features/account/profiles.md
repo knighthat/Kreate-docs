@@ -11,7 +11,7 @@ Profiles let several people, or several moods, share one install. Each profile h
 - history and statistics;
 - downloads;
 - settings, including theme, language and fonts;
-- YouTube Music and OpenSubsonic sign-ins.
+- YouTube Music, OpenSubsonic, Discord and ListenBrainz sign-ins.
 
 ## Managing profiles
 
@@ -28,9 +28,12 @@ Some things are shared by every profile, so only the **default profile** can cha
 
 - the song cache, downloads and image cache sizes, and clearing them
   ([Storage](../offline/storage.md));
+- logging;
+- the [update settings](../../Installation/updating.md) and the Patreon sign-in;
 - [backup and restore](../backup/backup-and-restore.md).
 
-Those rows say *Shared by every profile, only Default can change it* in other profiles.
+In other profiles those are grayed out or read-only, with a note saying only the default profile
+can use them.
 
 ## Account page
 

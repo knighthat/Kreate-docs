@@ -7,6 +7,10 @@ description: "Library scanning, back-button behavior, page buttons and the resta
 
 **Settings → General**: how the app behaves.
 
+## Updates
+
+See [Updating Kreate](../../Installation/updating.md).
+
 ## Library
 
 | Setting | Default | What it does |
@@ -40,6 +44,12 @@ playlist's header. The two playlist buttons are never the same.
 ## Picture in picture
 
 See [Picture in picture](../playback/picture-in-picture.md).
+
+## Privacy
+
+| Setting | Default | What it does |
+|---------|---------|--------------|
+| **Screenshot sensitive data** | Off | Off: screens showing sign-in details can't be captured, and appear blank in recent apps. On: screenshots are allowed on every screen. |
 
 ## Logging
 

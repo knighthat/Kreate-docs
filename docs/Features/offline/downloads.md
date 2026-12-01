@@ -22,6 +22,24 @@ Downloads use the stream quality of the song's source for the current network.
 
 Downloaded songs show a **downloaded** badge, cached ones a **cached** badge.
 
+Deleting a download leaves a song you've played or added to a playlist in your library.
+
+## Download buttons
+
+To handle many songs without opening each menu, turn on the **Download** switch in the sheet of
+the Songs tab, a playlist, an album, a server artist's list of songs, or the queue. A button appears over each YouTube Music and server song's cover (in place of the number on
+album tracks):
+
+| The song is | Tap to |
+|-------------|--------|
+| Not downloaded | Download it |
+| Cached | Move it to your downloads, or remove it from the cache |
+| Downloading or waiting | Cancel (a ring fills while it downloads and spins while it waits) |
+| Paused | Resume |
+| Downloaded | Delete the download |
+
+The switch turns off while you move or remove songs.
+
 ## Notifications
 
 Downloads show in notifications, grouped as downloading, downloaded and failed:
@@ -42,11 +60,12 @@ A download waiting for Wi-Fi or for the battery says so.
 - **In progress**: the running download and the next in line; **See more** opens the
   [download queue](#the-download-queue).
 - Every downloaded song with its size and quality, newest first (the button in the bar flips it).
-- Source chips filter by source.
+- A search bar above the songs matches title, artists or album.
 - Tap a song to play the list from it.
 
-The sheet has **Play all**, **Shuffle**, **Play next**, **Add to queue**, **Delete all** (only what's
-shown when filtered; asks first) and **Show disliked**.
+The sheet has **Play**, **Shuffle**, **Add next**, **Add last**,
+[source chips](../library/home.md#source-chips), the **Disliked** chip (disliked songs are hidden
+at first) and **Delete all** (only what's shown when searched or filtered; asks first).
 
 ## The download queue
 
@@ -69,6 +88,22 @@ Tap a download to pause, resume or retry it; **Cancel** at the end of the row st
 | **Download lyrics** | Off | Keeps a song's lyrics from your lyrics source once it's fully downloaded |
 
 The space downloads may take is set under [Storage](./storage.md#song-downloads).
+
+## Exporting a song to a file
+
+A downloaded song can be saved as an ordinary audio file, to use in another app or on another
+device: open its [menu](../library/song-menu.md), tap **Export to file** and choose where to save
+it. The suggested name is *Artists - Title*. Songs are exported one at a time.
+
+The file is tagged with the title, artists, album, album artist, track number, year, lyrics (synced
+ones as line-timed LRC), MusicBrainz recording and cover:
+
+- tags the file already has are kept, and only missing ones are filled in;
+- values you [edited](../library/editing.md) in Kreate replace the file's;
+- loudness and source link tags are never added or changed.
+
+On Android 10 and newer, Opus audio downloaded as WebM is saved as an `.opus` file, without
+re-encoding. Older versions keep the downloaded format.
 
 ## Profiles
 

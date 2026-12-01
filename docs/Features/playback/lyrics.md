@@ -34,7 +34,7 @@ Background vocals show as their own lines when the source marks them.
 | **LyricsPlus** | Mostly word by word |
 | **YouTube Music** | Plain text, for YouTube Music songs |
 
-Kreate asks one source at a time.
+Kreate asks one source at a time, once the Lyrics page is on screen.
 
 ## The lyrics bar
 
@@ -77,7 +77,7 @@ Importing another file replaces the old one. **Change source → Remove imported
 |---------|---------|--------------|
 | **Lyrics source** | LRCLIB | Where lyrics come from first |
 | **Preferred timing** | Word by word | The finest timing to show; finer lyrics are shown coarser |
-| **Always fetch lyrics** | Off | On: lyrics are fetched every time and never saved. Off: lyrics are saved and shown again without fetching. |
+| **Always fetch lyrics** | Off | On: lyrics are fetched every time they show. Off: saved lyrics are shown without fetching again. Fetched lyrics are saved either way. |
 | **Text size** | 100% | Size of the lyrics text |
 
 **Download lyrics** under **Settings → Data → Downloads** saves a song's lyrics once it's fully

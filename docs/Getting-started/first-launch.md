@@ -69,7 +69,12 @@ Sign in to bring your accounts along:
 - **OpenSubsonic**: the address of your server plus a username and password, or an API key. See
   [OpenSubsonic](../Features/sources/opensubsonic.md).
 
-Skip it to sign in later under **Settings → Network**.
+For a server, Kreate checks the sign-in as soon as you've entered it: the tile says *Signed in* only
+once the server accepts it, and otherwise says why. A self-signed certificate can't be trusted
+during setup; allow it in the settings afterwards
+(see [Self-signed certificates](../Features/sources/opensubsonic.md#self-signed-certificates)).
+
+Skip this page to sign in later under **Settings → Network**.
 
 ## 5. Basic settings
 

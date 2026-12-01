@@ -61,8 +61,21 @@ Liking a song in Kreate stars it on the server while song sync is on. **Bookmark
 | **On Wi-Fi** | Original | Quality on unmetered networks |
 | **On mobile data** | High | Quality on metered networks |
 | **ReplayGain reference** | −18 LUFS | The loudness your server's ReplayGain tags bring songs to. See [Loudness](../playback/loudness.md). |
+| **Report plays to the server** | On | See [below](#reporting-plays) |
 
 Quality below Original is a highest bitrate: the server converts songs above it.
+
+## Reporting plays
+
+With **Report plays to the server** on, your server knows what you're listening to: Kreate tells it
+which of its songs is playing, and counts a play once you've heard half of the song or 4 minutes of
+it. Off, the server isn't told what you play.
+
+Plays the server didn't receive are kept and sent later, with the time they began. They're only
+sent to the same server address and user they were waiting for.
+
+If your server forwards plays to ListenBrainz, don't send server songs from Kreate as well: see
+[Songs sent twice](../integrations/listenbrainz.md#songs-sent-twice).
 
 ## Server playlists
 

@@ -19,11 +19,11 @@ how they update and where you get them.
 | --- | --- | --- | --- |
 | **Source code** | Fully open source | Open source, with some third-party services | Open source, with some closed-source libraries |
 | **Telemetry** | None | Opt-in, off unless you turn it on | See the Patreon page |
-| **Updates** | Through your app store | Built-in updater (OTA) | Through Patreon |
+| **[Updates](./updating.md)** | Through your app store | Built-in updater (OTA) | Built-in updater, signed in with Patreon |
 | **Features** | Core features | Core features | Core features plus advanced ones |
 | **License** | Open source | Open source | A separate license |
 | **Price** | Free | Free | For paid supporters |
-| **Get it from** | F-Droid, IzzyOnDroid, GitHub (`kreate-foss.apk`) | GitHub, Obtainium, OpenAPK | Patreon |
+| **Get it from** | F-Droid, IzzyOnDroid, GitHub | GitHub, Obtainium, OpenAPK | Patreon |
 
 :::tip Not sure which one to pick?
 
@@ -66,12 +66,12 @@ The GitHub build is published on the
 [releases page](https://github.com/knighthat/Kreate/releases/latest) the moment a version is
 ready, so it is always the newest. Each release has a universal APK and one for each type of
 processor; [Why are there multiple APKs?](/docs/faq/multiple-apks) explains which to pick. The
-same page also has `kreate-foss.apk`, the FOSS build.
+same page also has the FOSS build, in the same variants, with `foss` in the file names.
 
 It includes some third-party services that the FOSS build leaves out:
 
-- **Built-in updater (OTA).** Kreate checks for new releases and installs them from inside the
-  app, so you don't have to download each version by hand.
+- **[Built-in updater (OTA)](./updating.md).** Kreate checks for new releases and installs them
+  from inside the app, so you don't have to download each version by hand.
 - **Opt-in telemetry.** Nothing is collected unless you turn it on.
 - Other services that some features rely on.
 
@@ -86,7 +86,8 @@ You can also get the GitHub build through:
 ## <Icon icon='simple-icons:patreon' /> Patreon build {#patreon-build}
 
 The Patreon build is only available on [Patreon](https://www.patreon.com/knighthat), for paid
-supporters. It offers more advanced features than the other builds.
+supporters. It offers more advanced features than the other builds, and
+[updates itself](./updating.md#patreon-build) once you sign in with Patreon.
 
 Kreate's own code in this build is open source, but some of the libraries that come with it to
 provide those features are not. Because of them, the build is distributed under a different license

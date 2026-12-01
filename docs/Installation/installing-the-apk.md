@@ -60,7 +60,7 @@ through the rest.
 ## Something went wrong?
 
 - **App not installed as app isn't compatible with your phone**: the APK is for a different
-  processor. Download `kreate-universal.apk`; see
+  processor. Download the file ending in `-universal.apk`; see
   [Why are there multiple APKs?](/docs/faq/multiple-apks).
 - **App not installed as package conflicts with an existing package**: another Kreate build is
   already installed. See [Switching between builds](./choosing-your-build.md#switching-between-builds).

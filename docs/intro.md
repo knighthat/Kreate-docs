@@ -31,16 +31,22 @@ toward the same history and statistics.
 | [Lyrics](./Features/playback/lyrics.md) | Synced lyrics, word by word when the source has them, from four sources |
 | [Loudness](./Features/playback/loudness.md) | Evens out the volume, using your server's ReplayGain and measuring local files |
 | [Sleep timer](./Features/playback/sleep-timer.md) | Minutes or end of song, controllable from its notification |
-| [Downloads](./Features/offline/downloads.md) | Download songs for offline listening; streamed songs are cached |
+| [Downloads](./Features/offline/downloads.md) | Download songs for offline listening and export them as tagged files; streamed songs are cached |
 | [History and statistics](./Features/account/statistics.md) | Every play kept on the device, with charts and top lists |
 | [Profiles](./Features/account/profiles.md) | Each profile has its own library and settings |
+| [ListenBrainz](./Features/integrations/listenbrainz.md) | Add what you play to your ListenBrainz history, or report it to your server |
 | [Android Auto](./Features/integrations/android-auto.md) | Browse your library and use voice search in the car |
 | [Backup](./Features/backup/backup-and-restore.md) | Save everything to one file; import from the old Kreate app |
 
 ## Privacy
 
-Your history, statistics, likes and settings are kept **on your device**. Passwords and sign-ins
-never leave the device, not even in a backup.
+Your history, statistics, likes and settings are kept **on your device**. Backups never hold
+passwords or sign-ins; those are only sent to the service they sign you in to.
+
+What you play leaves the device only where a feature sends it, for example
+[ListenBrainz](./Features/integrations/listenbrainz.md) (off until you turn it on) or
+[reporting plays to your own server](./Features/sources/opensubsonic.md#reporting-plays) (on once
+you connect one).
 
 ## License
 

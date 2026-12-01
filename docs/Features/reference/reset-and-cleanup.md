@@ -13,10 +13,11 @@ Every action here asks first.
 [profile](../account/profiles.md)'s settings back to how they came:
 
 - every setting of the profile, including its language and fonts;
-- it's **signed out** of every account and server: YouTube Music, OpenSubsonic, Discord.
+- it's **signed out** of every account and server: YouTube Music, OpenSubsonic, Discord,
+  ListenBrainz (unsent listens are deleted).
 
-What stays: your library, history and playlists, other profiles, and storage sizes and logging
-settings, which belong to the whole device.
+What stays: your library, history and playlists, other profiles, the Patreon sign-in, and storage
+sizes, logging and update settings, which belong to the whole device.
 
 Some settings take effect only after the app restarts.
 

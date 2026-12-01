@@ -22,6 +22,9 @@ are grayed out. Tap **Export** and choose where to save the file.
 Playlists of YouTube Music and your OpenSubsonic server live on their source already, so they
 have no export.
 
+A playlist's CSV file lists songs; it holds no audio. To save a song itself as a file, see
+[Exporting a song to a file](../offline/downloads.md#exporting-a-song-to-a-file).
+
 ## Importing a file
 
 On the Playlists tab, open the sheet and tap **Import from file**, then pick a `.csv` file. Every

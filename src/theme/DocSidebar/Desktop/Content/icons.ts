@@ -28,6 +28,7 @@ import {
   Folder01Icon,
   Globe02Icon,
   HardDriveIcon,
+  HeadphonesIcon,
   HelpCircleIcon,
   Home01Icon,
   InformationCircleIcon,
@@ -49,6 +50,7 @@ import {
   PlayIcon,
   PlayListIcon,
   Plug01Icon,
+  RefreshIcon,
   Rocket01Icon,
   Search01Icon,
   SecurityCheckIcon,
@@ -92,6 +94,7 @@ export const DOC_ICONS: Record<string, IconSvgElement> = {
 
   'Installation/choosing-your-build': CheckListIcon,
   'Installation/installing-the-apk': SmartPhone01Icon,
+  'Installation/updating': RefreshIcon,
 
   'Getting-started/first-launch': Flag02Icon,
   'Getting-started/finding-your-way': Navigation03Icon,
@@ -131,6 +134,7 @@ export const DOC_ICONS: Record<string, IconSvgElement> = {
   'Features/integrations/android-auto': Car01Icon,
   'Features/integrations/open-with-and-links': Link01Icon,
   'Features/integrations/discord': DiscordIcon,
+  'Features/integrations/listenbrainz': HeadphonesIcon,
 
   'Features/customization/appearance': PaintBrush01Icon,
   'Features/customization/behavior': Settings02Icon,

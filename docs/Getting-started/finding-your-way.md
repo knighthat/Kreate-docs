@@ -18,8 +18,9 @@ The top bar has three buttons:
 | **Profile** | Your Account page: History, Statistics, Liked, Disliked, Downloaded and Switch profile |
 | **Settings** | Every setting, see the [settings map](../Features/reference/settings.md) |
 
-Each tab's toolbar also has a button that opens a sheet with that tab's actions (play all, shuffle,
-open a random item…) and filters.
+Each tab's toolbar has a search bar that narrows the tab, and a button that opens a sheet with
+that tab's actions (play, shuffle, open a random item…) and
+[chips](../Features/library/home.md#chips) to filter it.
 
 ## The mini player
 

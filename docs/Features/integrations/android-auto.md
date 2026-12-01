@@ -11,8 +11,8 @@ for music by voice.
 ## Browsing
 
 Auto shows the same four tabs as the app, **Songs**, **Albums**, **Artists** and **Playlists**,
-with the same items and the same source filters you set on the home tabs. Albums and artists show
-as grids.
+with the same items, following the sources you picked or excluded on the home tabs. Albums and
+artists show as grids.
 
 Song rows show *artists • album*.
 

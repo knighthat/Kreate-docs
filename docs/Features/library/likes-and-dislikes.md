@@ -23,8 +23,10 @@ A liked song shows up on the **Liked** page (Account → Liked).
 A disliked song is **hidden** from your lists and **removed from the queue** at once. It shows up on
 the **Disliked** page (Account → Disliked).
 
-To see disliked songs in a list anyway, turn on **Show disliked** in the Songs tab's or the
-Downloaded page's sheet; they're marked with a thumb.
+To see disliked songs in a list anyway, tap the **Disliked** [chip](./home.md#filter-chips) in the
+sheet of the Songs tab, the Downloaded page or a playlist. It starts red (hidden); one tap turns it
+off, which shows them along with the rest, and a second shows only disliked songs. They're marked
+with a thumb.
 
 Where a dislike goes:
 
@@ -44,13 +46,15 @@ while signed out, that YouTube Music still lists as liked, becomes liked again o
 
 - Songs newest first; the button in the bar flips to oldest first.
 - Each row says how long ago you liked it.
-- Source chips filter by source.
+- A search bar above the songs matches title, artists or album.
+- [Source chips](./home.md#source-chips) in the sheet filter by source.
 - Tap a song to play it alone.
-- The sheet has **Unlike all**. It asks first, and says when songs will also be unliked on YouTube
-  Music or removed from your server's favorites. With source chips selected, only the songs shown
-  are unliked. One message sums up the result, with **Undo**.
+- The sheet's **Unlike** button unlikes every song shown. It asks first, and says when songs will
+  also be unliked on YouTube Music or removed from your server's favorites. With a search or chips
+  narrowing the list, only the songs shown are unliked. One message sums up the result, with
+  **Undo**.
 
 ## The Disliked page
 
-The same layout, with **Undislike all** in the sheet. Undisliked songs show up in your lists again.
-To take back one dislike, tap **Dislike** again in the song's menu.
+The same layout, with **Undislike** in the sheet for every song shown. Undisliked songs show up in
+your lists again. To take back one dislike, tap **Dislike** again in the song's menu.

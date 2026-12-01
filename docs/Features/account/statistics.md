@@ -12,8 +12,8 @@ worked out on your device.
 
 The settings button in the top bar opens a sheet of filters:
 
-- **Source** chips: count only some sources. This applies to everything on the page, the donut
-  too.
+- **Source** chips: count only some sources, or [exclude](../library/home.md#source-chips) some.
+  This applies to everything on the page, the donut too.
 - **Date range**: **All time** (default), **This month**, **3 months**, **6 months**, **This
   year**, or any range from the calendar. *3 months* and *6 months* end today.
 

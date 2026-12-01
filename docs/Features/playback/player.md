@@ -51,12 +51,14 @@ Each page has its own row of buttons above the tabs.
 
 ## Radio
 
-**Start radio** in a song's menu plays 30 songs like it:
+**Start radio** in a song's menu plays songs like it:
 
 - for YouTube Music and server songs, the source suggests them;
 - for device songs, Kreate picks them from your own library.
 
-Radio songs aren't added to your library unless you play them.
+A radio [keeps going](./queue.md#queues-that-keep-going): more songs are added as you near the end
+of the queue. Disliked songs are left out, and radio songs aren't added to your library unless you
+play them.
 
 ## Notification and lock screen
 

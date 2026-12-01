@@ -28,8 +28,11 @@ Then:
 - **Start radio**: plays songs like this one.
 - **Go to album**, and the song's artists (with several, you pick one).
 - **Details**: [MusicBrainz details](./details.md) of the song.
-- **Edit**: [your own title, artists and cover](./editing.md).
+- **Edit**: [your own title, artists, cover and playback range](./editing.md).
 - Actions of the list you're in, such as **Remove from playlist** or **Delete from history**.
+- **Export to file** (YouTube Music and server songs): saves a downloaded song as a
+  [tagged audio file](../offline/downloads.md#exporting-a-song-to-a-file). Grayed out until the
+  song is downloaded.
 
 YouTube songs found without an album or artist id look them up when you tap **Go to album** or an
 artist, with a spinner while they do. Device songs whose album or artist isn't known show those
@@ -56,7 +59,8 @@ Long press an album, artist or playlist card:
 - **Share**
 - **Details** (albums and artists): [MusicBrainz details](./details.md)
 - **Edit**: [your own name and picture](./editing.md)
-- **Delete** for playlists you can delete
+- **Export playlist** for local playlists, see [Import and export](./import-and-export.md)
+- **Delete playlist** for local playlists and your own YouTube Music and server ones
 
 <div className="screens">
 
@@ -68,8 +72,13 @@ Long press an album, artist or playlist card:
 
 The ⋮ button on an item's own page:
 
-| Page | Buttons | Rows |
-|------|---------|------|
-| Album | Play, Bookmark, Share | Shuffle, Play next, Add to queue, go to the artist, Statistics, Edit; Reorder on device albums |
-| Artist | Play, Follow, Share | Shuffle, Play next, Add to queue, Details, Statistics, Edit |
-| Playlist | Play next, Add to queue, Share | Move and remove switches, Edit, Delete playlist (your own playlists); Add to library (YouTube Music) |
+| Page | Buttons | Rows | Switches |
+|------|---------|------|----------|
+| Album | Play, Bookmark, Share | Shuffle, Play next, Add to queue, Go to artist, Statistics, Edit | Reorder (device albums), Download |
+| Artist | Play, Follow, Share | Shuffle, Play next, Add to queue, Details, Statistics, Edit | |
+| Playlist | Add next, Add last, Save (YouTube Music: add to your library), Share | Edit playlist, Export playlist (local), Delete playlist (your own) | Unlock to move songs, Remove songs, Search bar, Download |
+
+A playlist's menu also has its [chips](./playlists.md#searching-and-filtering-a-playlist). On wide
+screens, buttons already shown in the page's bar aren't repeated.
+
+**Download** shows [download buttons](../offline/downloads.md#download-buttons) over the songs.

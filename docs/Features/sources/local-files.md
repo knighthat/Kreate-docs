@@ -21,7 +21,8 @@ albums and artists.
 | **Loudness analyzer** | On | Measures how loud each local song is, so [Even out loudness](../playback/loudness.md) works for them too. |
 | **Scan interval** | 30 minutes | How often Kreate looks for new local media in the background. |
 
-Scans also run when the app starts. A scan shows a notification while it runs ("N songs
+Scans also run when the app starts, and as soon as you allow the permission, whether from Kreate's
+prompt or the system settings. A scan shows a notification while it runs ("N songs
 scanned"); the loudness analyzer shows its own progress, and lists the songs it couldn't analyze.
 
 :::tip

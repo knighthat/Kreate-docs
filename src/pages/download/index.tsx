@@ -20,17 +20,17 @@ const SECTIONS: Section[] = [
   {
     build: 'foss',
     title: 'FOSS build',
-    description: 'Fully open source, with no telemetry and no closed-source libraries. Updates come through the store you install it from.',
+    description: 'Fully open source, with no closed-source libraries. Updates come through the store you install it from.',
   },
   {
     build: 'github',
     title: 'GitHub build',
-    description: 'The newest version as soon as it is released, with a built-in updater and opt-in telemetry. Obtainium and OpenAPK install the same APK.',
+    description: 'The newest version as soon as it is released, with a built-in updater. Obtainium and OpenAPK install the same APK.',
   },
   {
     build: 'patreon',
     title: 'Patreon build',
-    description: 'Advanced features for paid supporters. Some of its libraries are closed source, so it comes under a separate license.',
+    description: 'Advanced features for paid supporters. It is released under the same license as the other builds.',
   },
 ];
 

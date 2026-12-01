@@ -17,13 +17,19 @@ how they update and where you get them.
 
 | | FOSS | GitHub | Patreon |
 | --- | --- | --- | --- |
-| **Source code** | Fully open source | Open source, with some third-party services | Open source, with some closed-source libraries |
-| **Telemetry** | None | Opt-in, off unless you turn it on | See the Patreon page |
+| **Source code** | Fully open source | Open source, with some third-party services | Open source |
 | **[Updates](./updating.md)** | Through your app store | Built-in updater (OTA) | Built-in updater, signed in with Patreon |
-| **Features** | Core features | Core features | Core features plus advanced ones |
-| **License** | Open source | Open source | A separate license |
+| **Features** | Core features | Core + non-free services | Core + paid services |
+| **License** | GPL 3.0 and later | GPL 3.0 and later | GPL 3.0 and later |
 | **Price** | Free | Free | For paid supporters |
 | **Get it from** | F-Droid, IzzyOnDroid, GitHub | GitHub, Obtainium, OpenAPK | Patreon |
+
+:::warning Anti-Feature notice
+
+The FOSS build is open source, but it still uses YouTube Music and lyrics services, which are not
+free software.
+
+:::
 
 :::tip Not sure which one to pick?
 
@@ -35,7 +41,7 @@ how they update and where you get them.
 
 ## FOSS build
 
-The FOSS build stays true to open source. It has **no telemetry** and **no closed-source
+The FOSS build stays true to open source. It has **no closed-source
 libraries**: every line that runs on your phone can be read and built by anyone.
 
 Open source is about the code in the app, not the services it connects to. The FOSS build still
@@ -72,7 +78,6 @@ It includes some third-party services that the FOSS build leaves out:
 
 - **[Built-in updater (OTA)](./updating.md).** Kreate checks for new releases and installs them
   from inside the app, so you don't have to download each version by hand.
-- **Opt-in telemetry.** Nothing is collected unless you turn it on.
 - Other services that some features rely on.
 
 You can also get the GitHub build through:
@@ -89,10 +94,8 @@ The Patreon build is only available on [Patreon](https://www.patreon.com/knighth
 supporters. It offers more advanced features than the other builds, and
 [updates itself](./updating.md#patreon-build) once you sign in with Patreon.
 
-Kreate's own code in this build is open source, but some of the libraries that come with it to
-provide those features are not. Because of them, the build is distributed under a different license
-from the FOSS and GitHub builds. Read the terms on Patreon before you
-install it.
+The build is released under the same license as the FOSS and GitHub builds. The only difference is
+that its advanced features are available to paid supporters.
 
 ## Switching between builds
 

@@ -9,7 +9,7 @@ Each Kreate release comes with several APKs. They are the same app, built for di
 
 ## The files
 
-Every build (GitHub, FOSS and Patreon) comes in the same five variants. The end of the file name
+Every release comes in five variants. The end of the file name
 tells them apart:
 
 | File name ends in | For |
@@ -20,9 +20,8 @@ tells them apart:
 | `-x86_64.apk` | 64-bit Intel/AMD devices |
 | `-x86.apk` | 32-bit Intel/AMD devices |
 
-GitHub and Patreon files start with `kreate`, FOSS files with `kreate-foss`. GitHub and FOSS files
-are on GitHub's releases page, Patreon ones on [Patreon](https://www.patreon.com/cw/knighthat). See
-[Choosing your build](/docs/choosing-your-build) for how the builds differ.
+The files are on [Patreon](https://www.patreon.com/cw/knighthat). See
+[Choosing your build](/docs/choosing-your-build) for details.
 
 ## Why build for each CPU?
 
@@ -55,22 +54,17 @@ If you see it, download the universal APK or the one for your phone's processor 
 
 ## Can I switch between them?
 
-Yes. The APKs of one build are the same app with the same signature, so you can install one over
+Yes. The APKs of one release are the same app with the same signature, so you can install one over
 another, for example to move from the universal APK to the `-arm64.apk` one. Your library and
 settings are kept.
 
 To go from a CPU-specific APK back to the universal one, wait for a newer version: Android refuses
 the universal APK of the version you have, as it counts as older.
 
-Moving between the GitHub, FOSS and Patreon builds is different. If the installed build is signed
-with a different key, Android refuses the new APK:
+If the installed app is signed with a different key (for example a build from another source),
+Android refuses the new APK:
 
 ![Android dialog: App not installed as package conflicts with an existing package](./img/multiple-apks-package-conflict.webp)
 
-See [Switching between builds](/docs/choosing-your-build#switching-between-builds) for how to move
-without losing your library.
-
-## What about F-Droid and IzzyOnDroid?
-
-They ship the universal FOSS APK, `kreate-foss-universal.apk`. Your store installs and updates it
-for you, so there is no file to pick.
+In that case [back up](/docs/features/backup/backup-and-restore) your library, uninstall Kreate,
+install the new APK and restore your backup.

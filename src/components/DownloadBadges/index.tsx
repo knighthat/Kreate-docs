@@ -4,7 +4,7 @@ import clsx from 'clsx';
 import styles from './styles.module.css'
 
 
-export type Build = 'foss' | 'github' | 'patreon'
+export type Build = 'patreon'
 
 type Platform = {
   /** Display name; also the file name under /img/get-it-on/. */
@@ -19,11 +19,6 @@ type Platform = {
 
 /** Every place Kreate can be downloaded from, in the order the downloads page shows them. */
 export const PLATFORMS: Platform[] = [
-  { name: 'GitHub', slug: 'github', build: 'github', featured: true },
-  { name: 'F-Droid', slug: 'f-droid', build: 'foss', featured: true },
-  { name: 'IzzyOnDroid', slug: 'izzyondroid', build: 'foss' },
-  { name: 'Obtainium', slug: 'obtainium', build: 'github' },
-  { name: 'OpenAPK', slug: 'openapk', build: 'github' },
   { name: 'Patreon', slug: 'patreon', build: 'patreon', featured: true },
 ];
 

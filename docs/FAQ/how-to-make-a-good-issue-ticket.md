@@ -29,9 +29,9 @@ if you're experiencing similar problems mentioned above.
 
 ### Update the app
 
-Your issue could be fixed in a recent version. Check the latest one on GitHub's
-[releases](https://github.com/knighthat/Kreate/releases/latest) page and
-[update](/docs/updating), or wait if your distribution platform hasn't shipped it yet.
+Your issue could be fixed in a recent version. Check the latest one on
+[Patreon](https://www.patreon.com/knighthat) and
+[update](/docs/updating).
 
 If you're already on the latest version, install it again: some problems come from an installation
 or update that went wrong. Install the same APK on top, or remove the app and install it fresh
@@ -102,7 +102,7 @@ something like `App crashes when I select a song`.
 
 ### Kreate version
 
-**Settings → About → Version**. Copy it as shown, for example `3.0.0+github`.
+**Settings → About → Version**. Copy it as shown, for example `3.0.0`.
 
 :::tip[Why is it important?]
 Specifying the version lets the devs know when the first problem as reported.
@@ -119,7 +119,7 @@ your ticket being closed without notice.
 
 ### Where you got the app
 
-GitHub, F-Droid / IzzyOnDroid (the FOSS build), Patreon, or other.
+Patreon, or other.
 
 ### Android version and device
 

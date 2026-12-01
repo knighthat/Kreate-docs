@@ -232,7 +232,7 @@ export default function Verify(): ReactNode {
         <details className={styles.details}>
           <summary>Official signing certificate</summary>
           <p>
-            Official APKs from GitHub, F-Droid, IzzyOnDroid and Patreon are all signed with this certificate. You can also check an APK yourself with <code>apksigner verify --print-certs kreate-universal.apk</code>.
+            Official APKs from Patreon are signed with this certificate. You can also check an APK yourself with <code>apksigner verify --print-certs kreate-universal.apk</code>.
           </p>
           <ul>
             {TRUSTED_SIGNERS.map(s => (

@@ -41,7 +41,7 @@ See everyone who helped on the [Translators](/translators) page.
 
 Other icons and logos come from [Freepik](https://www.freepik.com), [SVG Repo](https://www.svgrepo.com),
 [icon-icons](https://icon-icons.com), [svglogo.co](https://svglogo.co) and [yesicon](https://yesicon.app).
-Store badges and logos (F-Droid, IzzyOnDroid, Obtainium, OpenAPK, GitHub, Patreon, Android) belong to their owners.
+Store badges and logos (Patreon, Android) belong to their owners.
 
 ## 📸 Screenshots
 

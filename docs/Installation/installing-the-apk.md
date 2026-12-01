@@ -1,13 +1,12 @@
 ---
 id: installing-the-apk
 title: Installing the APK
-description: "Install a Kreate APK you downloaded from GitHub or Patreon: allowing unknown apps, the install prompt and Play Protect."
+description: "Install a Kreate APK you downloaded from Patreon: allowing unknown apps, the install prompt and Play Protect."
 slug: /docs/installing-the-apk
 sidebar_position: 1
 ---
 
-This page is for APKs you download yourself, from GitHub or Patreon. F-Droid and IzzyOnDroid
-install Kreate for you; follow your store's prompts instead.
+This page is for the APK you download from Patreon.
 
 Not sure which APK to download? See [Why are there multiple APKs?](/docs/faq/multiple-apks).
 
@@ -63,5 +62,6 @@ through the rest.
   processor. Download the file ending in `-universal.apk`; see
   [Why are there multiple APKs?](/docs/faq/multiple-apks).
 - **App not installed as package conflicts with an existing package**: another Kreate build is
-  already installed. See [Switching between builds](./choosing-your-build.md#switching-between-builds).
+  already installed. [Back up](/docs/features/backup/backup-and-restore) your library, uninstall
+  it, install this APK and restore.
 - Not sure the APK is genuine? [Verify it](/verify) before installing.

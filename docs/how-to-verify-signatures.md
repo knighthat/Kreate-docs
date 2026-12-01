@@ -55,8 +55,7 @@ After a file passes, the page also shows the app's version, permissions and bund
 
 :::
 
-APKs from GitHub releases, IzzyOnDroid and F-Droid are all signed with the official certificate,
-so they should all pass.
+Official APKs are signed with the official certificate, so they should pass.
 
 ## 🛠️ Verify manually
 

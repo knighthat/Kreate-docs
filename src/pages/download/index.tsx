@@ -18,16 +18,6 @@ type Section = {
 
 const SECTIONS: Section[] = [
   {
-    build: 'foss',
-    title: 'FOSS build',
-    description: 'Fully open source, with no closed-source libraries. Updates come through the store you install it from.',
-  },
-  {
-    build: 'github',
-    title: 'GitHub build',
-    description: 'The newest version as soon as it is released, with a built-in updater. Obtainium and OpenAPK install the same APK.',
-  },
-  {
     build: 'patreon',
     title: 'Patreon build',
     description: 'Advanced features for paid supporters. It is released under the same license as the other builds.',
@@ -45,12 +35,12 @@ export default function Download(): ReactNode {
   return (
     <Layout
       title='Download'
-      description={`Every place you can download ${APP_NAME} from.`}
+      description={`Where you can download ${APP_NAME} from.`}
     >
       <main className={clsx('container', styles.page)}>
         <h1>Download {APP_NAME}</h1>
         <p className={styles.lead}>
-          {APP_NAME} comes in three builds. Pick one below, or read <Link to={CHOOSING_BUILD}>Choosing your build</Link> for a full comparison.
+          {APP_NAME} is available on Patreon. Read <Link to={CHOOSING_BUILD}>Choosing your build</Link> for details.
         </p>
 
         {SECTIONS.map( ({ build, title, description }) => (
@@ -65,10 +55,6 @@ export default function Download(): ReactNode {
             <BuildBadges build={build} className={styles.badges} />
           </section>
         ))}
-
-        <div className={clsx('alert alert--warning', styles.switching)} role='note'>
-          Switching to a different build may not install as an update. If Android refuses it, <Link to='/docs/features/backup/backup-and-restore'>back up your library</Link>, uninstall, then install the new build and restore.
-        </div>
 
         <nav className={styles.nextSteps} aria-label='Next steps'>
           {NEXT_STEPS.map( ({ to, label }) => (

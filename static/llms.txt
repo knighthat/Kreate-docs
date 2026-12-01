@@ -2,7 +2,7 @@
 
 > Kreate is a free, open-source (GPL-3.0-or-later) Android music player that plays YouTube Music, self-hosted OpenSubsonic servers (Navidrome and others) and the audio files on the device, all from one library. It is written in Kotlin with Jetpack Compose and Material 3. Package name: `me.knighthat.kreate`. Kreate is not affiliated with, funded, authorized or endorsed by YouTube, Google LLC or any of their affiliates.
 
-Kreate v3 is a rewrite from scratch. Versions up to v2 were a fork of RiMusic built around YouTube Music alone; v3 was rewritten to support several music sources, and it can import the library of the old app. v3 is in beta (beta builds are offered through Patreon). Older versions are distributed on GitHub releases, F-Droid, IzzyOnDroid, Obtainium and OpenAPK (see Choosing your build below). No feature is paywalled; donations are optional.
+Kreate v3 is a rewrite from scratch. Versions up to v2 were a fork of RiMusic built around YouTube Music alone; v3 was rewritten to support several music sources, and it can import the library of the old app. v3 is in beta (beta builds are offered through Patreon). Builds are distributed through Patreon only (see Choosing your build below). No feature is paywalled; donations are optional.
 
 **How the app works**
 
@@ -83,7 +83,7 @@ Kreate v3 is a rewrite from scratch. Versions up to v2 were a fork of RiMusic bu
 
 ## Installation and FAQ
 
-- [Choosing your build](https://kreate.knighthat.me/docs/choosing-your-build): Where to get Kreate (GitHub, F-Droid, IzzyOnDroid, Obtainium or OpenAPK) and the pros and cons of each.
+- [Choosing your build](https://kreate.knighthat.me/docs/choosing-your-build): Where to get Kreate (Patreon) and what the build includes.
 - [How to verify signatures](https://kreate.knighthat.me/docs/how-to-verify-signatures): Why APK signatures matter and how to check that your Kreate download is genuine with apksigner or Java's keytool.
 - [Why are there multiple APKs?](https://kreate.knighthat.me/docs/FAQ/multiple-apks): Why Kreate ships several APKs per release, what R8 and ABI splits do, and which file to download for your phone.
 - [Release and Uncompressed](https://kreate.knighthat.me/docs/faq/minified_and_full): The difference between Kreate's release and uncompressed APKs, which one to install and how to switch.
@@ -104,6 +104,5 @@ Kreate v3 is a rewrite from scratch. Versions up to v2 were a fork of RiMusic bu
 
 - [License](https://github.com/knighthat/Kreate/blob/kreate3/LICENSE): GPL-3.0-or-later
 - [Source file index](https://github.com/knighthat/Kreate/blob/kreate3/.claude/file-index.md): maps every source file of each module to what it does
-- [IzzyOnDroid listing](https://apt.izzysoft.de/packages/me.knighthat.kreate)
 - [Patreon](https://patreon.com/knighthat): v3 beta builds and optional support
 - [Liberapay](https://liberapay.com/knighthat): optional support

@@ -1,18 +1,12 @@
 ---
 id: updating
 title: Updating Kreate
-description: "How each build updates: the built-in updater of the GitHub and Patreon builds, update channels and release notes."
+description: "How Kreate updates: the built-in updater, update channels and release notes."
 slug: /docs/updating
 sidebar_position: 2
 ---
 
-How Kreate updates depends on your [build](./choosing-your-build.md):
-
-| Build | Updates come from |
-| --- | --- |
-| **GitHub** | The built-in updater, from the latest stable release on GitHub |
-| **Patreon** | The built-in updater, once you're signed in with a paid Patreon membership |
-| **FOSS** | The store you installed it from. The update settings show *Not available in FOSS build*. |
+Kreate updates itself through the built-in updater, once you're signed in with a paid Patreon membership.
 
 ## Settings
 
@@ -21,7 +15,7 @@ How Kreate updates depends on your [build](./choosing-your-build.md):
 | Setting | Default | What it does |
 |---------|---------|--------------|
 | **Auto update mode** | Ask | See below |
-| **Update channel** | The installed version's | Patreon build only. **Stable**: stable releases. **Beta**: beta and stable releases. **Alpha**: alpha, beta and stable releases. |
+| **Update channel** | The installed version's | **Stable**: stable releases. **Beta**: beta and stable releases. **Alpha**: alpha, beta and stable releases. |
 | **Check for update** | | Checks right away, whatever the mode |
 
 Update settings belong to the device, so only the
@@ -56,8 +50,7 @@ version is skipped here too.
 - Android may still ask you to confirm an install.
 - The app closes when the update is installed; open it again.
 
-On GitHub, the download is checked against the size and checksum the release lists before it's
-installed.
+The download is checked against the size and checksum the release lists before it's installed.
 
 ## Patreon build
 

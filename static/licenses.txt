@@ -1,8 +1,35 @@
-https://www.freepik.com
-Git logo - https://creativecommons.org/licenses/by/3.0/
-Ion icons - https://opensource.org/license/mit
+Docusaurus - https://docusaurus.io
+  MIT - https://github.com/facebook/docusaurus/blob/main/LICENSE
 
-https://www.svgrepo.com
-https://icon-icons.com
-https://svglogo.co
-https://yesicon.app
+docusaurus-search-local - https://github.com/easyops-cn/docusaurus-search-local
+  MIT - https://github.com/easyops-cn/docusaurus-search-local/blob/master/LICENSE
+
+React Bits (David Haz) - https://reactbits.dev
+  MIT + Commons Clause - https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md
+
+Material Design Icons (Pictogrammers) - https://github.com/Templarian/MaterialDesign
+  Apache 2.0 - https://github.com/Templarian/MaterialDesign/blob/master/LICENSE
+
+Bootstrap Icons (The Bootstrap Authors) - https://github.com/twbs/icons
+  MIT - https://github.com/twbs/icons/blob/main/LICENSE.md
+
+Simple Icons (Simple Icons Collaborators) - https://github.com/simple-icons/simple-icons
+  CC0 1.0 - https://github.com/simple-icons/simple-icons/blob/develop/LICENSE.md
+
+Ionicons (Ionic) - https://github.com/ionic-team/ionicons
+  MIT - https://opensource.org/license/mit
+
+Git logo (Jason Long) - https://git-scm.com/downloads/logos
+  CC BY 3.0 - https://creativecommons.org/licenses/by/3.0/
+
+Other icons and logos
+  https://www.freepik.com
+  https://www.svgrepo.com
+  https://icon-icons.com
+  https://svglogo.co
+  https://yesicon.app
+
+Stock photos in the screenshots (creators are listed at https://kreate.knighthat.me/docs/credits)
+  Pexels License - https://www.pexels.com/license/
+  Pixabay Content License - https://pixabay.com/service/license-summary/
+  Unsplash License - https://unsplash.com/license

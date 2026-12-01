@@ -116,46 +116,33 @@ const config: Config = {
       style: 'dark',
       links: [
         {
-          title: 'Docs',
+          title: 'Pages',
           items: [
             {
               label: 'Documentation',
               to: '/docs',
             },
-          ],
-        },
-        {
-          title: 'Community',
-          items: [
             {
-              label: 'Github Discussion',
-              href: `${GITHUB_URL}/${APP_REPO_PATH}/discussions`
+              label: 'Blogs',
+              to: '/blog',
             },
-            {
-              label: 'Discord Server',
-              href: 'https://kreate.knighthat.me/discord'
-            }
-          ],
-        },
-        {
-          title: 'More',
-          items: [
             {
               label: 'About KnightHat',
               href: `${GITHUB_URL}/${OWNER}`,
             },
+          ],
+        },
+        {
+          title: 'Source code',
+          items: [
             {
-              label: 'About Kreate',
-              href: `${GITHUB_URL}/${APP_REPO_PATH}`,
+              label: 'Application',
+              href: `${GITHUB_URL}/${APP_REPO_PATH}`
             },
             {
-              label: 'Source code',
-              href: `${GITHUB_URL}/${DOC_REPO_PATH}`,
-            },
-            {
-              label: 'Blogs',
-              to: 'blog'
-            },
+              label: 'Website',
+              href: `${GITHUB_URL}/${DOC_REPO_PATH}`
+            }
           ],
         },
         {

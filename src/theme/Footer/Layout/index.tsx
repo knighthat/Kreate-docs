@@ -1,12 +1,11 @@
 import type { ReactNode } from 'react';
 import clsx from 'clsx';
 import Link from '@docusaurus/Link';
-import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import { ThemeClassNames } from '@docusaurus/theme-common';
 import type { Props } from '@theme/Footer/Layout';
 import { Icon } from '@Iconify';
 
-import { APP_NAME, APP_REPO_PATH, GITHUB_URL } from '@site/constants';
+import { APP_NAME, APP_REPO_PATH, GITHUB_URL, OWNER } from '@site/constants';
 import styles from './styles.module.css';
 
 
@@ -21,8 +20,6 @@ const socials = [
  * `copyright` still come from `themeConfig.footer` in docusaurus.config.ts.
  */
 export default function FooterLayout( { style, links, logo, copyright }: Props ): ReactNode {
-  const { siteConfig } = useDocusaurusContext();
-
   return(
     <footer
       className={clsx(ThemeClassNames.layout.footer.container, 'footer', styles.footer, {
@@ -37,12 +34,9 @@ export default function FooterLayout( { style, links, logo, copyright }: Props )
               {APP_NAME}
             </Link>
 
-            {/* Message mirrors `tagline` in docusaurus.config.ts; keep them in sync. */}
-            {siteConfig.tagline && (
-              <p className={styles.tagline}>
-                Music your way
-              </p>
-            )}
+            <p className={styles.byline}>
+              by <a href={`${GITHUB_URL}/${OWNER}`} target='_blank' rel='noopener noreferrer'>KnightHat</a>
+            </p>
 
             <ul className={styles.socials}>
               {socials.map( ( { label, icon, href } ) => (

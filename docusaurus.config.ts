@@ -134,10 +134,6 @@ const config: Config = {
               label: 'Blogs',
               to: '/blog',
             },
-            {
-              label: 'About KnightHat',
-              href: `${GITHUB_URL}/${OWNER}`,
-            },
           ],
         },
         {

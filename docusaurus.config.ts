@@ -18,6 +18,14 @@ try {
   process.loadEnvFile();
 } catch {}
 
+// Inline SVG from static/vector, for the footer's HTML string (React components can't go in there).
+const footerIcon = (file: string) =>
+  fs.readFileSync(path.join('static/vector', file), 'utf8')
+    .replace(/<svg[^>]*>/, tag =>
+      tag.replace(/\s(width|height)="[^"]*"/g, '')
+        .replace('<svg', '<svg width="1.1em" height="1.1em" aria-hidden="true" style="vertical-align:-0.2em;margin-right:0.25em"'))
+    .trim();
+
 const config: Config = {
   staticDirectories: ['static', GENERATED_STATIC_DIR],
   title: APP_NAME,
@@ -159,7 +167,7 @@ const config: Config = {
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} ${APP_NAME}. Built with <a href='https://docusaurus.io/' target="_blank">Docusaurus</a>. Powered by <a href='https://vercel.com/' target="_blank">Vercel</a>`,
+      copyright: `Copyright © ${new Date().getFullYear()} ${APP_NAME}. Built with <a href='https://docusaurus.io/' target="_blank">${footerIcon('docusaurus.svg')}<b>Docusaurus</b></a>. Powered by <a href='https://vercel.com/' target="_blank">${footerIcon('vercel-icon-dark.svg')}<b>Vercel</b></a>`,
     },
     prism: {
       theme: prismThemes.github,

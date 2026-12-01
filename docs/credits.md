@@ -36,6 +36,7 @@ See everyone who helped on the [Translators](/translators) page.
 | Bootstrap Icons     | [The Bootstrap Authors](https://github.com/twbs/icons)                                   | [MIT](https://github.com/twbs/icons/blob/main/LICENSE.md)                                  |
 | Simple Icons        | [Simple Icons Collaborators](https://github.com/simple-icons/simple-icons)               | [CC0 1.0](https://github.com/simple-icons/simple-icons/blob/develop/LICENSE.md)            |
 | Ionicons            | [Ionic](https://github.com/ionic-team/ionicons)                                          | [MIT](https://opensource.org/license/mit)                                                  |
+| UI components       | [React Bits](https://reactbits.dev) by [David Haz](https://github.com/DavidHDev)         | [MIT + Commons Clause](https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md)       |
 | Git logo            | [Jason Long](https://git-scm.com/downloads/logos)                                        | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)                                  |
 
 Other icons and logos come from [Freepik](https://www.freepik.com), [SVG Repo](https://www.svgrepo.com),

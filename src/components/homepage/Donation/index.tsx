@@ -119,7 +119,7 @@ function WalletCard( { name, icon, color, ticker, address }: Wallet ): ReactNode
 
 export default function Donation(): ReactNode {
   return(
-    <section className={styles.section}>
+    <section id='support-kreate' className={styles.section}>
       <div className='container'>
         <h2 className={styles.heading}>
           Support Kreate

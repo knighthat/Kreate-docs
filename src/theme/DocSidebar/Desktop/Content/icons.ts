@@ -50,6 +50,7 @@ import {
   PlayIcon,
   PlayListIcon,
   Plug01Icon,
+  PuzzleIcon,
   RefreshIcon,
   Rocket01Icon,
   Search01Icon,
@@ -149,6 +150,7 @@ export const DOC_ICONS: Record<string, IconSvgElement> = {
   'Features/reference/reset-and-cleanup': Delete02Icon,
 
   'FAQ/multiple-apks': PackageIcon, // why-there-are-multiple-apks.md, `id: multiple-apks`
+  'FAQ/features-missing-in-build': PuzzleIcon, // why-features-missing-in-my-build.md, `id: features-missing-in-build`
   'FAQ/playback-stops-halfway-through': PauseCircleIcon,
   'FAQ/how-to-make-a-good-issue-ticket': Bug01Icon,
 };

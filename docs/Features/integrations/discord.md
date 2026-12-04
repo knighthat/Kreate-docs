@@ -5,13 +5,14 @@ title: Discord
 description: "Show what you play and browse on your Discord profile."
 ---
 
+import BuildSupport from '@components/BuildSupport';
+
+<BuildSupport builds={['github', 'patreon']}>
+In the FOSS build, the Discord row says *Not available in FOSS build*.
+</BuildSupport>
+
 Kreate can show what you're listening to on your Discord profile, with the cover, the artist and
 how far into the song you are.
-
-:::note
-Discord isn't in the **FOSS** build. Its row says *Not available in FOSS build*. See
-[Choosing your build](../../Installation/choosing-your-build.md).
-:::
 
 ## Signing in
 

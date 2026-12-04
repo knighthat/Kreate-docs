@@ -5,6 +5,13 @@ title: Lyrics
 description: "Synced lyrics word by word or line by line, lyrics sources, lyrics from a file and lyrics settings."
 ---
 
+import BuildSupport from '@components/BuildSupport';
+
+<BuildSupport builds={['foss', 'github', 'patreon']} title='Some sources vary by build'>
+The FOSS build only gets lyrics from **YouTube Music** and **LRCLIB**. **Better Lyrics** and
+**LyricsPlus** are in the GitHub and Patreon builds.
+</BuildSupport>
+
 The **Lyrics** page of the full player shows the playing song's lyrics.
 
 ## Synced lyrics
@@ -27,12 +34,12 @@ Background vocals show as their own lines when the source marks them.
 
 ## Sources
 
-| Source | Timing it usually has |
-|--------|-----------------------|
-| **LRCLIB** (default) | Plain text or line by line |
-| **Better Lyrics** | Mostly word by word |
-| **LyricsPlus** | Mostly word by word |
-| **YouTube Music** | Plain text, for YouTube Music songs |
+| Source | Timing it usually has | Builds |
+|--------|-----------------------|--------|
+| **LRCLIB** (default) | Plain text or line by line | All |
+| **Better Lyrics** | Mostly word by word | GitHub, Patreon |
+| **LyricsPlus** | Mostly word by word | GitHub, Patreon |
+| **YouTube Music** | Plain text, for YouTube Music songs | All |
 
 Kreate asks one source at a time, once the Lyrics page is on screen.
 

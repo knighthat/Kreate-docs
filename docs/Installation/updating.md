@@ -6,6 +6,12 @@ slug: /docs/updating
 sidebar_position: 2
 ---
 
+import BuildSupport from '@components/BuildSupport';
+
+<BuildSupport builds={['github', 'patreon']}>
+The FOSS build has no built-in updater. The **Update channel** setting and the Patreon sign-in are only in the Patreon build.
+</BuildSupport>
+
 Kreate updates itself through the built-in updater, once you're signed in with a paid Patreon membership.
 
 ## Settings

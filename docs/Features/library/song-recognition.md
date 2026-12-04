@@ -5,13 +5,12 @@ title: Song recognition
 description: "Hold the Songs tab to find out what's playing around you, then play it."
 ---
 
+import BuildSupport from '@components/BuildSupport';
+
+<BuildSupport builds={['github', 'patreon']} />
+
 Hear a song you don't know? Kreate can listen to it and tell you what it is, using
 [Shazam](https://www.shazam.com).
-
-:::note
-Song recognition isn't in the **FOSS** build. See
-[Choosing your build](../../Installation/choosing-your-build.md).
-:::
 
 ## Listening
 

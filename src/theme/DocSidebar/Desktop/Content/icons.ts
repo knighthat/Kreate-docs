@@ -4,6 +4,7 @@
 // Anything missing here simply renders without an icon.
 
 import {
+  AiBrain01Icon,
   Album02Icon,
   Alert02Icon,
   Analytics01Icon,
@@ -91,6 +92,7 @@ export const CATEGORY_ICONS: Record<string, IconSvgElement> = {
 export const DOC_ICONS: Record<string, IconSvgElement> = {
   intro: InformationCircleIcon,
   'how-to-verify-signatures': SecurityCheckIcon,
+  'ai-usage': AiBrain01Icon,
   credits: FavouriteIcon,
 
   'Installation/choosing-your-build': CheckListIcon,

@@ -3,7 +3,7 @@ id: credits
 title: Credits
 description: "The projects, people and resources Kreate and this website are built on."
 slug: /docs/credits
-sidebar_position: 5
+sidebar_position: 6
 ---
 
 Kreate is written and maintained by [knighthat](https://github.com/knighthat). This page thanks the people

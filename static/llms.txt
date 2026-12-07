@@ -85,6 +85,7 @@ Kreate v3 is a rewrite from scratch. Versions up to v2 were a fork of RiMusic bu
 
 - [Choosing your build](https://kreate.knighthat.me/docs/choosing-your-build): Where to get Kreate (Patreon) and what the build includes.
 - [How to verify signatures](https://kreate.knighthat.me/docs/how-to-verify-signatures): Why APK signatures matter and how to check that your Kreate download is genuine with apksigner or Java's keytool.
+- [How AI is used](https://kreate.knighthat.me/docs/ai-usage): Where artificial intelligence helps with the app and the website, and where it isn't used.
 - [Why are there multiple APKs?](https://kreate.knighthat.me/docs/FAQ/multiple-apks): Why Kreate ships several APKs per release, what R8 and ABI splits do, and which file to download for your phone.
 - [Release and Uncompressed](https://kreate.knighthat.me/docs/faq/minified_and_full): The difference between Kreate's release and uncompressed APKs, which one to install and how to switch.
 - [Playback stops halfway through](https://kreate.knighthat.me/docs/faq/playback-stops-halfway-through): Why songs stop partway through, from YouTube blocks to corrupted cache, and how to tell whether Kreate is at fault.

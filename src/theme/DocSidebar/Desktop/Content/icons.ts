@@ -6,6 +6,7 @@
 import {
   AiBrain01Icon,
   Album02Icon,
+  ArrowDataTransferHorizontalIcon,
   Alert02Icon,
   Analytics01Icon,
   Archive02Icon,
@@ -91,6 +92,7 @@ export const CATEGORY_ICONS: Record<string, IconSvgElement> = {
 
 export const DOC_ICONS: Record<string, IconSvgElement> = {
   intro: InformationCircleIcon,
+  'migrate-from-v2': ArrowDataTransferHorizontalIcon,
   'how-to-verify-signatures': SecurityCheckIcon,
   'ai-usage': AiBrain01Icon,
   credits: FavouriteIcon,

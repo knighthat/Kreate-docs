@@ -18,7 +18,8 @@ library from every source together.
 
 The bar in each tab's toolbar narrows that tab as you type. Songs match on title, artists or
 album, albums on title or artists, artists and playlists on name. The button in the bar empties it.
-The arrows beside the bar [sort the tab](./sorting.md).
+The arrows beside the bar [sort the tab](./sorting.md), and the button inside it turns on
+[fuzzy search](./fuzzy-search.md), which forgives typos.
 
 This only narrows what's on the tab. To search a whole source, use [Search](./search.md).
 

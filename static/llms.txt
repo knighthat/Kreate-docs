@@ -54,6 +54,7 @@ Kreate v3 is a rewrite from scratch. Versions up to v2 were a fork of RiMusic bu
 - [Network and proxies](https://kreate.knighthat.me/docs/features/sources/proxy): Network timeouts and retries, plus HTTP or SOCKS5 proxies for every source or just one.
 - [Home tabs](https://kreate.knighthat.me/docs/features/library/home): The Songs, Albums, Artists and Playlists tabs: source chips, pull to refresh and each tab's actions and filters.
 - [Sorting](https://kreate.knighthat.me/docs/features/library/sorting): Sort the home tabs, playlists and account pages by one field or several.
+- [Fuzzy search](https://kreate.knighthat.me/docs/features/library/fuzzy-search): Find items in a list despite typos, accents or word order, and its settings.
 - [Search](https://kreate.knighthat.me/docs/features/library/search): Search your library, YouTube Music or your server, with suggestions, recent searches and results by kind.
 - [Song and item menus](https://kreate.knighthat.me/docs/features/library/song-menu): Everything in the long-press menu of a song, album, artist or playlist, and the download button's states.
 - [Likes and dislikes](https://kreate.knighthat.me/docs/features/library/likes-and-dislikes): How likes and dislikes work, how they sync with YouTube Music and your server, and the Liked and Disliked pages.

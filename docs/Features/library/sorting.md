@@ -45,7 +45,8 @@ come first. Pinned playlists always stay on top.
 
 **Add to playlist** menus list playlists in the order of the Playlists tab.
 
-With the search bar's fuzzy search on, the best match comes first instead.
+With [fuzzy search](./fuzzy-search.md) on, items containing what you typed come first in this order,
+then the closest matches.
 
 ## Playlists
 

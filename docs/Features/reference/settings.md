@@ -18,6 +18,7 @@ Every settings page and what's on it; tap a section to read about it. Settings b
 | [Library](../sources/local-files.md) | Scan local media, Loudness analyzer, Scan interval |
 | [Navigation](../customization/behavior.md#navigation) | Exit on back, Confirm exit, Open player from notification |
 | [Albums / Artists / Playlists](../customization/behavior.md#page-buttons) | Page button, First button, Second button |
+| [Fuzzy search](../library/fuzzy-search.md#settings) | Always fuzzy search, Minimum chars, Minimum match |
 | [Picture in picture](../playback/picture-in-picture.md) | Picture in picture, Text size |
 | [Privacy](../customization/behavior.md#privacy) | Screenshot sensitive data |
 | [Logging](./logs-and-crashes.md) *(shared)* | Log level, Rollover size, Keep, Delete crash logs after, Export, Copy |

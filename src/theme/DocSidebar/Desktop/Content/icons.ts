@@ -57,6 +57,7 @@ import {
   RefreshIcon,
   Rocket01Icon,
   Search01Icon,
+  SearchList01Icon,
   SecurityCheckIcon,
   Settings01Icon,
   Settings02Icon,
@@ -121,6 +122,7 @@ export const DOC_ICONS: Record<string, IconSvgElement> = {
 
   'Features/library/home': Home01Icon,
   'Features/library/sorting': Sorting05Icon,
+  'Features/library/fuzzy-search': SearchList01Icon,
   'Features/library/search': Search01Icon,
   'Features/library/song-menu': MoreVerticalCircle01Icon,
   'Features/library/albums-and-artists': Album02Icon,

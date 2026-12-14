@@ -42,7 +42,8 @@ and, for YouTube Music artists, the monthly audience.
 
 Sections depend on the source: top songs, albums, singles and more. **See more** opens the full
 list. A server artist's **See more** lists every song by the artist; **Play** and **Shuffle** there
-start at once while the rest loads. That list's sheet has **Search bar** and **Download** switches.
+start at once while the rest loads. That list's sheet has **Search bar** and **Download** switches; the bar has
+[fuzzy search](./fuzzy-search.md).
 
 - The **page button** before ⋮: **Settings → General → Artists → Page button** (default Play).
 - **Follow**: subscribes on YouTube Music (signed in), stars on a server, otherwise kept on the

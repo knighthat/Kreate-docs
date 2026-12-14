@@ -56,7 +56,8 @@ copy. Under it: source badge, name, owner, song count and length, and two button
 The ⋮ menu narrows the page:
 
 - **Search bar** switch: shows a bar under the play buttons that matches title, artists or album.
-  It's off every time you open the page, and turning it off empties it.
+  It's off every time you open the page. Turning it off hides the bar but keeps the search. It has
+  [fuzzy search](./fuzzy-search.md) too.
 - **Disliked** (starts hidden), **Cached** and **Downloaded** [chips](./home.md#filter-chips).
 - [Source chips](./home.md#source-chips), on local playlists with songs from more than one source.
 

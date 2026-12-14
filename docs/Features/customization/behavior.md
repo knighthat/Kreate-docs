@@ -41,6 +41,11 @@ See [Music on your device](../sources/local-files.md).
 The album and artist page button sits before ⋮ in the top bar; the playlist buttons sit under the
 playlist's header. The two playlist buttons are never the same.
 
+## Fuzzy search
+
+How the search bars over your lists forgive typos: see
+[Fuzzy search](../library/fuzzy-search.md#settings).
+
 ## Picture in picture
 
 See [Picture in picture](../playback/picture-in-picture.md).

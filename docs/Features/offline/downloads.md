@@ -61,7 +61,8 @@ A download waiting for Wi-Fi or for the battery says so.
   [download queue](#the-download-queue).
 - Every downloaded song with its size and quality, newest first. Tap the button in the bar to flip
   the order, long press it to [sort by something else](../library/sorting.md#liked-disliked-and-downloaded).
-- A search bar above the songs matches title, artists or album.
+- A search bar above the songs matches title, artists or album, with
+  [fuzzy search](../library/fuzzy-search.md) if you like.
 - Tap a song to play the list from it.
 
 The sheet has **Play**, **Shuffle**, **Add next**, **Add last**,

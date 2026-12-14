@@ -29,6 +29,9 @@ Use **Sign out** on the sign-in page to remove the saved username, password and 
 
 ## Self-signed certificates
 
+A certificate from your own certificate authority works without this once that authority is
+installed on the device.
+
 If your server uses a certificate it signed itself:
 
 1. Turn on **Allow self-signed certificate**.

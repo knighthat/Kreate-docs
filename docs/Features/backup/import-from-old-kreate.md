@@ -27,7 +27,7 @@ A fresh install of Kreate opens the setup wizard. Its **Import** step brings you
 ![Step 4, Pick the migration file: open the folder you saved it to and tap the Kreate_migration zip file.](./img/1-setup-wizard/04-pick-file.webp)
 ![Step 5, Backup ready: the file is checked and kept, and restored once setup finishes. Tap Next.](./img/1-setup-wizard/05-backup-ready.webp)
 ![Step 6, Sign in (optional): sign in to YouTube Music, an OpenSubsonic or a Jellyfin server, or tap Next to skip.](./img/1-setup-wizard/06-sign-in.webp)
-![Step 7, Finish the setup: read the terms and tap Start listening. Kreate restarts and imports your library.](./img/1-setup-wizard/08-finish.webp)
+![Step 7, Finish the setup: read the terms and tap Start listening. Kreate restarts and imports your library.](./img/1-setup-wizard/07-finish.webp)
 
 </div>
 
@@ -62,8 +62,8 @@ library.
 
 <div className="tutorial">
 
-![Your library is back: songs come with their likes, play counts, albums and artists.](./img/1-setup-wizard/10-songs.webp)
-![Playlists too: every old playlist is now a playlist on this device.](./img/1-setup-wizard/11-playlists.webp)
+![Your library is back: songs come with their likes, play counts, albums and artists.](./img/1-setup-wizard/09-songs.webp)
+![Playlists too: every old playlist is now a playlist on this device.](./img/1-setup-wizard/10-playlists.webp)
 
 </div>
 
@@ -79,14 +79,22 @@ the songs the old app had downloaded:
 
 <div className="tutorial">
 
-![Downloads from the old app dialog, with Download all, Select and Close](./img/1-setup-wizard/09-old-downloads.webp)
+![Download your songs again? dialog, with Download all, Select and Close](./img/1-setup-wizard/08-old-downloads.webp)
 
 </div>
 
 | Choice | What happens |
 |--------|--------------|
 | **Download all** | Downloads every one of them |
-| **Select** | Opens a list to pick from; **Select all** and **Clear all** help. Leaving the list downloads the songs you picked (none is fine). |
+| **Select** | Opens a list to [pick from](#picking-songs) |
 | **Close** | Downloads nothing |
+
+### Picking songs
+
+Tap songs to select them, or use **Select all** and **Clear all**. Selected songs move to the top;
+drag the handle over a cover to set the order, as the top ones download first. Then tap the download
+button and confirm. The songs you didn't select won't be offered again.
+
+Going back leaves the list without downloading anything, and it isn't offered again.
 
 Songs that can't be found anymore are left out of the list.

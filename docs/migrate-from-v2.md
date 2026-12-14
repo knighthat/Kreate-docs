@@ -107,7 +107,7 @@ Downloaded files aren't moved, so Kreate asks whether to download those songs ag
 | Choice | What happens |
 |--------|--------------|
 | **Download all** | Downloads every one of them |
-| **Select** | Opens a list to pick from. Leaving it downloads the songs you picked (none is fine). |
+| **Select** | Opens a list to [pick songs and their order](./Features/backup/import-from-old-kreate.md#picking-songs) |
 | **Close** | Downloads nothing, and the question is gone |
 
 Songs that can't be found anymore are left out of the list.

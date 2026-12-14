@@ -14,7 +14,8 @@ description: "Save every profile, setting and your library to one file, and rest
 - Pictures you chose for playlists, songs, albums and artists
 - Fonts you picked
 
-**Not included**: passwords, API keys and sign-ins. They stay on this device. Downloaded and cached
+**Not included**: passwords, API keys, sign-ins and [proxy](../sources/proxy.md#proxy) addresses. They stay on
+this device. Downloaded and cached
 songs aren't included either, nor are the covers saved with downloads, or
 [ListenBrainz](../integrations/listenbrainz.md#unsent-listens) or
 [Last.fm listens](../integrations/lastfm.md#unsent-listens) still waiting to be sent.
@@ -53,6 +54,13 @@ library. The app restarts once it's done.
 </div>
 
 Sign-ins of profiles that exist both on this device and in the backup are kept.
+
+### Downloading your songs again
+
+The backup remembers which songs were downloaded, so after a restore Kreate asks whether to download
+them again: YouTube Music songs, and your server's when you're signed in to it. Choose **Download
+all**, **Select** to [pick songs and their order](./import-from-old-kreate.md#picking-songs), or
+**Close**.
 
 If the restore fails, Kreate puts back what you had before.
 

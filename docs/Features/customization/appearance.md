@@ -65,6 +65,24 @@ the font; going back drops it. **Reset** goes back to the default font.
 
 Fonts are kept per profile and included in backups.
 
+## Thumbnails
+
+Under **Song**, **Album**, **Artist** and **Playlist**. **Thumbnail roundness** goes from 0%, a
+square, to 100%, a circle.
+
+| Section | Roundness by default | Also has |
+|---------|----------------------|----------|
+| **Song** | 33% | |
+| **Album** | 22% | **Apply to details page**, **Centered texts** (off) |
+| **Artist** | 100% | **Centered texts** (on) |
+| **Playlist** | 33% | **Apply to details page** |
+
+**Apply to details page** (on by default) rounds the cover on an album's or playlist's page like its
+thumbnail. Turn it off to set **Details page roundness** for the page instead.
+
+**Centered texts** centers the texts under an album's or artist's thumbnail instead of aligning them
+to the left.
+
 ## Player text
 
 Under **Player**, for texts that are hard to read over a bright cover:

@@ -59,6 +59,7 @@ Every settings page and what's on it; tap a section to read about it. Settings b
 | [Language](../customization/appearance.md#language) | Language, Translate this language, Request new language |
 | [Layout](../customization/appearance.md#layout) | Icon only, Playlist initial, Binary units |
 | [Font](../customization/appearance.md#font) | App font, Lyrics font |
+| [Song, Album, Artist, Playlist](../customization/appearance.md#thumbnails) | Thumbnail roundness, Apply to details page, Details page roundness, Centered texts |
 | [Player](../customization/appearance.md#player-text) | Text outline, Outline lyrics, Outline queue |
 | [Launcher](../customization/appearance.md#app-icon) | App icon |
 
@@ -129,3 +130,13 @@ it out of everything. See [Reset and clean up](./reset-and-cleanup.md#reset-to-d
   text
 - **Source code**: the project on GitHub
 - **Report issue**: report a bug or ask for a feature on GitHub
+
+## Become a supporter
+
+In the GitHub and FOSS builds, **Settings → Become a supporter** links to the ways to help keep the
+project running:
+
+- **Patreon**, which unlocks the [Patreon build](../../Installation/choosing-your-build.md)'s
+  advanced features
+- **Liberapay**, an open source, non-profit way to donate
+- **Cryptocurrency**: Monero or Bitcoin, listed on the website

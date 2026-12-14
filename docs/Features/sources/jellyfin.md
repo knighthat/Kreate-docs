@@ -32,6 +32,9 @@ You can also sign in during the [setup wizard](../../Getting-started/first-launc
 
 ## Self-signed certificates
 
+A certificate from your own certificate authority works without this once that authority is
+installed on the device.
+
 If your server uses a certificate it signed itself, turn on **Allow self-signed certificate** and
 accept the certificate Kreate shows you. It works as it does for
 [OpenSubsonic servers](./opensubsonic.md#self-signed-certificates): only that certificate is

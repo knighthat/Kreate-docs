@@ -28,6 +28,9 @@ Turn on **Use a proxy**, then tap **Server**:
 Until it has a host and port, nothing is sent at all. **Clear** empties the proxy, **Save** keeps
 it.
 
+Proxy addresses aren't included in [backups](../backup/backup-and-restore.md), only whether each
+proxy is on. Set them again after restoring on another device.
+
 ### Per-source proxies
 
 YouTube Music and OpenSubsonic each have their own **Proxy** section. While a source's own proxy is

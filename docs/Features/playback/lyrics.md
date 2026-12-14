@@ -98,6 +98,8 @@ Importing another file replaces the old one. **Change source → Remove imported
 | **Lyrics source** | LRCLIB | Where lyrics come from first |
 | **Preferred timing** | Word by word | The finest timing to show; finer lyrics are shown coarser |
 | **Always fetch lyrics** | Off | On: lyrics are fetched every time they show. Off: saved lyrics are shown without fetching again. Fetched lyrics are saved either way. |
+| **Add paddings to lyrics** | Off | Adds room above the first line and below the last, so they can reach the middle too. The highlighted line then stays in the middle. |
+| **Centered lyrics** | Off | Centers every line across the page |
 | **Text size** | 100% | Size of the lyrics text |
 
 **Download lyrics** under **Settings → Data → Downloads** saves a song's lyrics once it's fully

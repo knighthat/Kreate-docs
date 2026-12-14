@@ -61,13 +61,13 @@ Every settings page and what's on it; tap a section to read about it. Settings b
 
 ## Network
 
-*Connections, your OpenSubsonic server and YouTube Music account.*
+*Connections, your OpenSubsonic and Jellyfin servers and YouTube Music account.*
 
 | Section | Settings |
 |---------|----------|
 | [Requests](../sources/proxy.md) | Connect timeout, Read timeout, Retries |
 | [Proxy](../sources/proxy.md#proxy) | Use a proxy, Server |
-| Sources | Configure YouTube Music, Configure OpenSubsonic |
+| Sources | Configure YouTube Music, Configure OpenSubsonic, Configure Jellyfin |
 | Integrations | [Configure Discord](../integrations/discord.md) (not in the FOSS build), [Configure ListenBrainz](../integrations/listenbrainz.md), [Configure Patreon](../../Installation/updating.md#patreon-build) (Patreon build), [Recognize songs with Shazam](../library/song-recognition.md#settings) (not in the FOSS build) |
 
 ### Configure YouTube Music
@@ -94,6 +94,12 @@ Main switch, Sign in (server address, password or API key), Allow self-signed ce
 library sync, Direct play, quality On Wi-Fi / On mobile data, ReplayGain reference, Report plays
 to the server, Proxy.
 See [OpenSubsonic servers](../sources/opensubsonic.md).
+
+### Configure Jellyfin
+
+Main switch, Allow self-signed certificate, Sign in, Direct play, quality On Wi-Fi / On mobile
+data, Report plays to the server, Sync songs / playlists / albums / artists, Proxy.
+See [Jellyfin](../sources/jellyfin.md).
 
 ## Backup
 

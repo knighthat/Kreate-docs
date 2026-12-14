@@ -1,5 +1,5 @@
 ---
-sidebar_position: 5
+sidebar_position: 6
 slug: /docs/features/sources/proxy
 title: Network and proxies
 description: "Network timeouts and retries, plus HTTP or SOCKS5 proxies for every source or just one."

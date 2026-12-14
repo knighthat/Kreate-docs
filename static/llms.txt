@@ -50,6 +50,7 @@ Kreate v3 is a rewrite from scratch. Versions up to v2 were a fork of RiMusic bu
 - [Music on your device](https://kreate.knighthat.me/docs/features/sources/local-files): Scan the music files on your phone, measure their loudness and reorder device albums.
 - [YouTube Music](https://kreate.knighthat.me/docs/features/sources/youtube-music): Use YouTube Music with or without an account: sign-in, sync, region, quality and login for playback.
 - [OpenSubsonic servers](https://kreate.knighthat.me/docs/features/sources/opensubsonic): Connect Navidrome or another OpenSubsonic server: sign-in, self-signed certificates, sync and quality.
+- [Jellyfin servers](https://kreate.knighthat.me/docs/features/sources/jellyfin): Connect a Jellyfin server: sign-in, self-signed certificates, sync, quality and downloads.
 - [Network and proxies](https://kreate.knighthat.me/docs/features/sources/proxy): Network timeouts and retries, plus HTTP or SOCKS5 proxies for every source or just one.
 - [Home tabs](https://kreate.knighthat.me/docs/features/library/home): The Songs, Albums, Artists and Playlists tabs: source chips, pull to refresh and each tab's actions and filters.
 - [Search](https://kreate.knighthat.me/docs/features/library/search): Search your library, YouTube Music or your server, with suggestions, recent searches and results by kind.

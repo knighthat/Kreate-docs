@@ -47,6 +47,19 @@ stops playing. With a choice that tries again, Kreate checks such a song first:
   places in playlists) moves over to it. A downloaded song is left as it is;
 - if there's none, it skips or stops as the setting says.
 
+## Playback
+
+What the player starts with.
+
+| Setting | Default | What it does |
+|---------|---------|--------------|
+| **Default repeat** | Off | What a new player repeats |
+| **Default shuffle** | Off | Whether a new player shuffles |
+| **Default player volume** | 100% | The player's own volume |
+| **Default playback speed** | 100% | See [Sound](./player.md#sound) |
+| **Default playback pitch** | 100% | See [Sound](./player.md#sound) |
+| **Allow change in player** | Off | On: repeat, shuffle, volume, speed and pitch changed while playing become the new defaults. Off: a change lasts until the player starts again. |
+
 ## Sound
 
 **Even out loudness** and **Target loudness**: see [Loudness](./loudness.md).

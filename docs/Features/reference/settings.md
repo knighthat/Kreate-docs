@@ -40,6 +40,7 @@ Every settings page and what's on it; tap a section to read about it. Settings b
 | Section | Settings |
 |---------|----------|
 | [Queue](../playback/playback-settings.md#queue) | Radio from Songs, Radio from search, Keep the queue, Fetch more songs, Save interval, When a song fails, Give up loading after |
+| [Playback](../playback/playback-settings.md#playback) | Default repeat, Default shuffle, Default player volume, Default playback speed, Default playback pitch, Allow change in player |
 | [Sound](../playback/loudness.md) | Even out loudness, Target loudness |
 | [Buffering](../playback/playback-settings.md#buffering) | Load ahead, Load before playing, Keep what was played |
 | [Sleep timer](../playback/sleep-timer.md#settings) | Remove button, Add button |
@@ -57,6 +58,7 @@ Every settings page and what's on it; tap a section to read about it. Settings b
 | [Language](../customization/appearance.md#language) | Language, Translate this language, Request new language |
 | [Layout](../customization/appearance.md#layout) | Icon only, Playlist initial, Binary units |
 | [Font](../customization/appearance.md#font) | App font, Lyrics font |
+| [Player](../customization/appearance.md#player-text) | Text outline, Outline lyrics, Outline queue |
 | [Launcher](../customization/appearance.md#app-icon) | App icon |
 
 ## Network

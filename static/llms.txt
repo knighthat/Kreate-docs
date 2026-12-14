@@ -61,7 +61,7 @@ Kreate v3 is a rewrite from scratch. Versions up to v2 were a fork of RiMusic bu
 - [Album and artist pages](https://kreate.knighthat.me/docs/features/library/albums-and-artists): Album and artist pages: the page button, bookmarking albums, following artists and reordering device albums.
 - [Editing songs, albums and artists](https://kreate.knighthat.me/docs/features/library/editing): Give a song, album or artist your own title, artists and picture without changing the source.
 - [Details from MusicBrainz](https://kreate.knighthat.me/docs/features/library/details): Look up a song, album or artist on MusicBrainz and pick the right match.
-- [The player](https://kreate.knighthat.me/docs/features/playback/player): The mini player and full player: controls, shuffle and repeat, radio and the media notification.
+- [The player](https://kreate.knighthat.me/docs/features/playback/player): The mini player and full player: controls, sound, background, stats for nerds, radio and the media notification.
 - [Queue](https://kreate.knighthat.me/docs/features/playback/queue): See, reorder and clear what plays next; the queue is kept across restarts.
 - [Lyrics](https://kreate.knighthat.me/docs/features/playback/lyrics): Synced lyrics word by word or line by line, lyrics sources and lyrics settings.
 - [Loudness](https://kreate.knighthat.me/docs/features/playback/loudness): Even out the volume between songs using YouTube's loudness, your server's ReplayGain or Kreate's analyzer.

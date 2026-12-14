@@ -65,6 +65,18 @@ the font; going back drops it. **Reset** goes back to the default font.
 
 Fonts are kept per profile and included in backups.
 
+## Player text
+
+Under **Player**, for texts that are hard to read over a bright cover:
+
+| Setting | Default | What it does |
+|---------|---------|--------------|
+| **Text outline** | 0 (none) | Width of an outline around the full player's title, artists, times and [stats](../playback/player.md#stats-for-nerds), up to 10 |
+| **Outline lyrics** | On | Outlines the lyrics too |
+| **Outline queue** | On | Outlines the queue's texts too |
+
+The last two work once **Text outline** is above 0.
+
 ## App icon
 
 **Launcher → App icon**: **Black** (default) or **Gradient**.

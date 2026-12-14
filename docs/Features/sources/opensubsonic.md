@@ -75,7 +75,8 @@ Plays the server didn't receive are kept and sent later, with the time they bega
 sent to the same server address and user they were waiting for.
 
 If your server forwards plays to ListenBrainz, don't send server songs from Kreate as well: see
-[Songs sent twice](../integrations/listenbrainz.md#songs-sent-twice).
+[Songs sent twice](../integrations/listenbrainz.md#songs-sent-twice). The same goes for
+[Last.fm](../integrations/lastfm.md#songs-sent-twice).
 
 ## Server playlists
 

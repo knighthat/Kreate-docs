@@ -78,6 +78,7 @@ Kreate v3 is a rewrite from scratch. Versions up to v2 were a fork of RiMusic bu
 - [General behavior](https://kreate.knighthat.me/docs/features/customization/behavior): Library scanning, back-button behavior, page buttons and the restart button.
 - [Android Auto](https://kreate.knighthat.me/docs/features/integrations/android-auto): Browse your library in the car and play music by voice with Android Auto.
 - [Open with and links](https://kreate.knighthat.me/docs/features/integrations/open-with-and-links): Open audio files and YouTube Music links in Kreate, and share links to songs and playlists.
+- [Last.fm](https://kreate.knighthat.me/docs/features/integrations/lastfm): Scrobble what you play to Last.fm (Patreon build): sign in, sources, unsent listens and server scrobbling.
 - [Settings map](https://kreate.knighthat.me/docs/features/reference/settings): Every settings page, what's on it and which page explains it.
 - [Troubleshooting](https://kreate.knighthat.me/docs/features/reference/troubleshooting): Fixes for songs that won't play, unreachable servers, missing local songs and other common problems.
 - [Logs and crash reports](https://kreate.knighthat.me/docs/features/reference/logs-and-crashes): Collect logs and crash reports to report a problem.

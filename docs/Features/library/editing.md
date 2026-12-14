@@ -41,8 +41,8 @@ slider, in whole seconds. The times under it show where the song starts and stop
 
 - Once you tap **Apply**, the song plays only that part, including where it's already queued.
 - The player's position and length count from the new start. Synced lyrics stay in step.
-- Scrobbling ([ListenBrainz](../integrations/listenbrainz.md) and your server) still counts it as
-  the whole song.
+- Scrobbling ([ListenBrainz](../integrations/listenbrainz.md), [Last.fm](../integrations/lastfm.md) and your server) still
+  counts it as the whole song.
 - The audio itself isn't cut. Song lists, [exported files](../offline/downloads.md#exporting-a-song-to-a-file)
   and exported playlists ignore the range.
 - Songs of unknown length have no slider.

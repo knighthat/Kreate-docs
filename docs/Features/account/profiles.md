@@ -11,7 +11,7 @@ Profiles let several people, or several moods, share one install. Each profile h
 - history and statistics;
 - downloads;
 - settings, including theme, language and fonts;
-- YouTube Music, OpenSubsonic, Discord and ListenBrainz sign-ins.
+- YouTube Music, OpenSubsonic, Discord, ListenBrainz and Last.fm sign-ins.
 
 ## Managing profiles
 

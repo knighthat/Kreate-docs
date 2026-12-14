@@ -60,7 +60,7 @@ Kreate runs on **Android** today, with more platforms planned.
 | **Sync** | Favorite songs, albums, artists and playlists |
 | **Quality** | Original, 320, 128 or 64 kbps; set separately for Wi-Fi and mobile data |
 | **Loudness** | Server normalization gain |
-| **Play reporting** | To your server, and optionally ListenBrainz |
+| **Play reporting** | To your server, and optionally ListenBrainz or Last.fm (Patreon build) |
 | **Other sources** | YouTube Music, OpenSubsonic servers, local audio files; more to come |
 | **Platforms** | Android phones, tablets and foldables; more platforms planned |
 | **License** | GPL 3.0 or later |

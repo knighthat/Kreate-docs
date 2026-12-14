@@ -68,7 +68,7 @@ Every settings page and what's on it; tap a section to read about it. Settings b
 | [Requests](../sources/proxy.md) | Connect timeout, Read timeout, Retries |
 | [Proxy](../sources/proxy.md#proxy) | Use a proxy, Server |
 | Sources | Configure YouTube Music, Configure OpenSubsonic, Configure Jellyfin |
-| Integrations | [Configure Discord](../integrations/discord.md) (not in the FOSS build), [Configure ListenBrainz](../integrations/listenbrainz.md), [Configure Patreon](../../Installation/updating.md#patreon-build) (Patreon build), [Recognize songs with Shazam](../library/song-recognition.md#settings) (not in the FOSS build) |
+| Integrations | [Configure Discord](../integrations/discord.md) (not in the FOSS build), [Configure ListenBrainz](../integrations/listenbrainz.md), [Configure Last.fm](../integrations/lastfm.md) (Patreon build), [Configure Patreon](../../Installation/updating.md#patreon-build) (Patreon build), [Recognize songs with Shazam](../library/song-recognition.md#settings) (not in the FOSS build) |
 
 ### Configure YouTube Music
 
@@ -87,6 +87,11 @@ covers: Largest cover, On Wi-Fi / On mobile data, Show private playlists. See
 
 Send listens to ListenBrainz, Sign in, Unsent listens, YouTube Music / OpenSubsonic / On device
 switches. See [ListenBrainz](../integrations/listenbrainz.md).
+
+### Configure Last.fm
+
+Send listens to Last.fm, Sign in, Unsent listens, YouTube Music / OpenSubsonic / Jellyfin / On device
+switches. Patreon build only. See [Last.fm](../integrations/lastfm.md).
 
 ### Configure OpenSubsonic
 

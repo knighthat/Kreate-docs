@@ -16,7 +16,8 @@ description: "Save every profile, setting and your library to one file, and rest
 
 **Not included**: passwords, API keys and sign-ins. They stay on this device. Downloaded and cached
 songs aren't included either, nor are the covers saved with downloads, or
-[ListenBrainz listens](../integrations/listenbrainz.md#unsent-listens) still waiting to be sent.
+[ListenBrainz](../integrations/listenbrainz.md#unsent-listens) or
+[Last.fm listens](../integrations/lastfm.md#unsent-listens) still waiting to be sent.
 
 ## Back up
 

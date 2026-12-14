@@ -40,6 +40,7 @@ Coming from another app or running your own server? See Kreate as a
 | [History and statistics](./Features/account/statistics.md) | Every play kept on the device, with charts and top lists |
 | [Profiles](./Features/account/profiles.md) | Each profile has its own library and settings |
 | [ListenBrainz](./Features/integrations/listenbrainz.md) | Add what you play to your ListenBrainz history, or report it to your server |
+| [Last.fm](./Features/integrations/lastfm.md) | Scrobble what you play (Patreon build) |
 | [Android Auto](./Features/integrations/android-auto.md) | Browse your library and use voice search in the car |
 | [Backup](./Features/backup/backup-and-restore.md) | Save everything to one file; import from the old Kreate app |
 
@@ -49,7 +50,8 @@ Your history, statistics, likes and settings are kept **on your device**. Backup
 passwords or sign-ins; those are only sent to the service they sign you in to.
 
 What you play leaves the device only where a feature sends it, for example
-[ListenBrainz](./Features/integrations/listenbrainz.md) (off until you turn it on) or
+[ListenBrainz](./Features/integrations/listenbrainz.md) and
+[Last.fm](./Features/integrations/lastfm.md) (both off until you turn them on) or
 [reporting plays to your own server](./Features/sources/opensubsonic.md#reporting-plays) (on once
 you connect one).
 

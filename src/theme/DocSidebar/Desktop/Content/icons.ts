@@ -35,6 +35,7 @@ import {
   Home01Icon,
   InformationCircleIcon,
   InformationSquareIcon,
+  LastFmIcon,
   LeftToRightListBulletIcon,
   LibraryIcon,
   Link01Icon,
@@ -147,6 +148,7 @@ export const DOC_ICONS: Record<string, IconSvgElement> = {
   'Features/integrations/open-with-and-links': Link01Icon,
   'Features/integrations/discord': DiscordIcon,
   'Features/integrations/listenbrainz': HeadphonesIcon,
+  'Features/integrations/lastfm': LastFmIcon,
 
   'Features/customization/appearance': PaintBrush01Icon,
   'Features/customization/behavior': Settings02Icon,

@@ -14,7 +14,7 @@ Every action here asks first.
 
 - every setting of the profile, including its language and fonts;
 - it's **signed out** of every account and server: YouTube Music, OpenSubsonic, Discord,
-  ListenBrainz (unsent listens are deleted).
+  ListenBrainz, Last.fm (unsent listens are deleted).
 
 What stays: your library, history and playlists, other profiles, the Patreon sign-in, and storage
 sizes, logging and update settings, which belong to the whole device.

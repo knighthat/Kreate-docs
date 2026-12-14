@@ -61,7 +61,7 @@ Kreate runs on **Android** today, with more platforms planned.
 | **Offline** | Downloads, song cache and local files |
 | **Lyrics** | Synced (line and word by word) and plain |
 | **Multiple users** | [Profiles](../Features/account/profiles.md), each with its own library and settings |
-| **Scrobbling** | [ListenBrainz](../Features/integrations/listenbrainz.md) and your own server |
+| **Scrobbling** | [ListenBrainz](../Features/integrations/listenbrainz.md), [Last.fm](../Features/integrations/lastfm.md) (Patreon build) and your own server |
 | **Price** | Free after the beta. All code is open source, paid features included; those features call paid services, and only supporter builds carry the keys they need |
 | **License** | GPL 3.0 or later |
 

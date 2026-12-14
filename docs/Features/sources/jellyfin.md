@@ -89,6 +89,8 @@ switch (off by default), and show on [Discord](../integrations/discord.md). If y
 forwards plays to ListenBrainz, leave the switch off, or they're
 [sent twice](../integrations/listenbrainz.md#songs-sent-twice).
 
+In the Patreon build, they can go to [Last.fm](../integrations/lastfm.md) the same way.
+
 ## Browsing and playlists
 
 - **Search** finds the server's songs, albums, artists and playlists.

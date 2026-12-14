@@ -44,4 +44,5 @@ To forget every play, use **Settings → Data → Database →
 Files opened from other apps aren't recorded.
 
 History stays on your device. To also keep one online, see
-[ListenBrainz](../integrations/listenbrainz.md).
+[ListenBrainz](../integrations/listenbrainz.md) or
+[Last.fm](../integrations/lastfm.md) (Patreon build).

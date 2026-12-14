@@ -18,6 +18,7 @@ library from every source together.
 
 The bar in each tab's toolbar narrows that tab as you type. Songs match on title, artists or
 album, albums on title or artists, artists and playlists on name. The button in the bar empties it.
+The arrows beside the bar [sort the tab](./sorting.md).
 
 This only narrows what's on the tab. To search a whole source, use [Search](./search.md).
 
@@ -96,10 +97,10 @@ on, a tapped song plays with songs like it instead.
 
 | Item | What it does |
 |------|--------------|
+| **Create playlist** | Makes a [new playlist](./playlists.md#creating-a-playlist) |
 | **Random** | Opens a random playlist |
 | **Play** | Plays a random playlist |
 | **Monthly** chip | Monthly playlists (grayed out unless you have some, for example from the [old app](../backup/import-from-old-kreate.md)) |
 | **Import from file** | Imports playlists from a CSV file, see [Import and export playlists](./import-and-export.md) |
 
-The button beside the sheet's, in the toolbar, creates a
-[new playlist](./playlists.md#creating-a-playlist). Pinned playlists come first.
+Pinned playlists come first.

@@ -17,7 +17,7 @@ A local playlist can hold songs from every source.
 
 ## Creating a playlist
 
-Tap the create button in the Playlists tab's toolbar, or the one in **Add to playlist**.
+Tap **Create playlist** in the Playlists tab's sheet, or the create button in **Add to playlist**.
 The bottom bar has one page per place a playlist can be made:
 
 - **Local** (default): name, and **Pin to the top**.
@@ -46,9 +46,9 @@ copy. Under it: source badge, name, owner, song count and length, and two button
 - **The two buttons** are chosen under **Settings → General → Playlists**: **First button**
   (default Play) and **Second button** (default Shuffle), from Play, Shuffle, Play next, Add to
   queue and Share. Share is hidden on local playlists.
-- **Order button** (before ⋮): flips the playlist, newest songs first or last. One setting for all
-  playlists. On a YouTube Music playlist it needs every song loaded: until then it looks off, and
-  tapping it asks to load the rest first.
+- **Order button** (before ⋮): tap to flip the playlist, long press to
+  [sort its songs](./sorting.md#playlists). On a YouTube Music playlist it needs every song loaded:
+  until then it looks off, and tapping it asks to load the rest first.
 - The page takes its colors from the playlist's picture, else its first song's cover.
 
 ## Searching and filtering a playlist

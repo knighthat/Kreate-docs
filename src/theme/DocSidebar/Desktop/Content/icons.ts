@@ -61,6 +61,7 @@ import {
   Settings01Icon,
   Settings02Icon,
   SlidersHorizontalIcon,
+  Sorting05Icon,
   SmartPhone01Icon,
   SparklesIcon,
   StarIcon,
@@ -119,6 +120,7 @@ export const DOC_ICONS: Record<string, IconSvgElement> = {
   'Features/sources/proxy': Globe02Icon,
 
   'Features/library/home': Home01Icon,
+  'Features/library/sorting': Sorting05Icon,
   'Features/library/search': Search01Icon,
   'Features/library/song-menu': MoreVerticalCircle01Icon,
   'Features/library/albums-and-artists': Album02Icon,

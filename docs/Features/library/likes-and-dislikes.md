@@ -44,7 +44,8 @@ while signed out, that YouTube Music still lists as liked, becomes liked again o
 
 ## The Liked page
 
-- Songs newest first; the button in the bar flips to oldest first.
+- Songs newest first; tap the button in the bar to flip to oldest first, long press it to
+  [sort by something else](./sorting.md#liked-disliked-and-downloaded).
 - Each row says how long ago you liked it.
 - A search bar above the songs matches title, artists or album.
 - [Source chips](./home.md#source-chips) in the sheet filter by source.

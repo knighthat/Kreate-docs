@@ -59,7 +59,8 @@ A download waiting for Wi-Fi or for the battery says so.
 - A **storage bar** with this profile's downloads, every profile's downloads and the size limit.
 - **In progress**: the running download and the next in line; **See more** opens the
   [download queue](#the-download-queue).
-- Every downloaded song with its size and quality, newest first (the button in the bar flips it).
+- Every downloaded song with its size and quality, newest first. Tap the button in the bar to flip
+  the order, long press it to [sort by something else](../library/sorting.md#liked-disliked-and-downloaded).
 - A search bar above the songs matches title, artists or album.
 - Tap a song to play the list from it.
 

@@ -65,7 +65,7 @@ server address, the next page, Sign in, fills it in for you.
 
 <div className="screens">
 
-![Sign in page with YouTube Music and OpenSubsonic](./img/sign-in.webp)
+![Sign in page with YouTube Music, OpenSubsonic and Jellyfin](./img/sign-in.webp)
 
 </div>
 
@@ -77,6 +77,15 @@ Each source has its own **Sign in** switch. Turn it on, then tap the row to sign
 - **OpenSubsonic**: the address of your server plus a username and password, or an API key. See
   [OpenSubsonic](../Features/sources/opensubsonic.md).
 - **Jellyfin**: the address of your server plus your username and password.
+
+:::warning[Restoring a backup with server songs]
+
+If the backup you chose on the previous page has downloaded songs from an OpenSubsonic or Jellyfin
+server, sign in to that server here. Kreate can only download those songs again while signed in;
+otherwise they're left out of the
+[songs to download again](../Features/backup/import-from-old-kreate.md#old-downloads).
+
+:::
 
 For an OpenSubsonic server, the row says *Signed in* only once the server accepts the sign-in, and
 otherwise says why. If the server uses a

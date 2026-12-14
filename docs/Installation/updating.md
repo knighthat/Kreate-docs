@@ -20,7 +20,7 @@ Kreate updates itself through the built-in updater, once you're signed in with a
 
 | Setting | Default | What it does |
 |---------|---------|--------------|
-| **Auto update mode** | Ask | See below |
+| **Auto update mode** | Off | See below |
 | **Update channel** | The installed version's | **Stable**: stable releases. **Beta**: beta and stable releases. **Alpha**: alpha, beta and stable releases. |
 | **Check for update** | | Checks right away, whatever the mode |
 
@@ -32,9 +32,12 @@ profile can check for an update.
 
 | Mode | What happens |
 |------|--------------|
-| **Off** | Kreate doesn't check by itself |
+| **Off** (default) | Kreate doesn't check by itself |
 | **Automatic** | A new update is downloaded and installed when you open the app |
-| **Ask** (default) | Kreate lets you know when a new update is available |
+| **Ask** | Kreate lets you know when a new update is available |
+
+If you grant **Install application** in the
+[setup wizard](../Getting-started/first-launch.md#2-permissions), the mode starts as **Automatic**.
 
 Unless the mode is **Off**, Kreate checks once a day, when the app comes on screen.
 
@@ -60,9 +63,18 @@ The download is checked against the size and checksum the release lists before i
 
 ## Patreon build
 
-Sign in under **Settings → Network → Configure Patreon** (default profile only). If you're signed
-out, or your membership doesn't include updates, Kreate says so with a **Sign in** or **Upgrade**
-button: once each time the app runs, and every time you check yourself.
+The Patreon build opens only while you're signed in with a Patreon account whose membership
+includes the app. Until then it shows:
+
+| You are | Buttons |
+|---------|---------|
+| Signed out | **Sign in**, **Download other versions** |
+| Signed in without access | **Check again**, **Upgrade**, **Sign out** |
+
+A membership that ends takes effect the next time Kreate renews the sign-in. Once in the app, the
+sign-in is under **Settings → Network → Configure Patreon** (default profile only). If your
+membership doesn't include updates, Kreate says so with an **Upgrade** button: once each time the
+app runs, and every time you check yourself.
 
 :::note
 Patreon builds **3.0.0-beta.3** and older can't update themselves. Download and

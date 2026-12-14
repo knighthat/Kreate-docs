@@ -8,8 +8,8 @@ description: "Synced lyrics word by word or line by line, lyrics sources, lyrics
 import BuildSupport from '@components/BuildSupport';
 
 <BuildSupport builds={['foss', 'github', 'patreon']} title='Some sources vary by build'>
-The FOSS build only gets lyrics from **YouTube Music** and **LRCLIB**. **Better Lyrics** and
-**LyricsPlus** are in the GitHub and Patreon builds.
+**Better Lyrics** and **LyricsPlus** are only in the GitHub and Patreon builds. The FOSS build has
+the other sources.
 </BuildSupport>
 
 The **Lyrics** page of the full player shows the playing song's lyrics.
@@ -40,8 +40,21 @@ Background vocals show as their own lines when the source marks them.
 | **Better Lyrics** | Mostly word by word | GitHub, Patreon |
 | **LyricsPlus** | Mostly word by word | GitHub, Patreon |
 | **YouTube Music** | Plain text, for YouTube Music songs | All |
+| **Your OpenSubsonic server** | Line by line or plain text, for its own songs | All |
 
 Kreate asks one source at a time, once the Lyrics page is on screen.
+
+The server's source is named after its software, like *Navidrome*. It isn't asked by itself: pick it
+with **Change source**, or set it as your **Lyrics source**. The server has to support the
+OpenSubsonic `songLyrics` extension.
+
+### Lyrics in your music files
+
+For a song on your device, Kreate shows the lyrics stored in the file's tags, named **File tags**,
+before it asks an online source. This happens when no lyrics are saved for the song yet, even with
+**Always fetch lyrics** on. **Reload** and a search skip the file.
+
+`.lrc` files next to your songs aren't read by themselves; [import](#lyrics-from-a-file) one by hand.
 
 ## The lyrics bar
 
@@ -96,8 +109,3 @@ A **Lyrics font** can be set under **Settings → UI → Font**.
 
 The lyrics can follow you out of the app in a small window. See
 [Picture in picture](./picture-in-picture.md).
-
-:::note
-Lyrics embedded in local files, `.lrc` files next to them and lyrics from OpenSubsonic servers
-aren't read by themselves yet. A `.lrc` file can be [imported](#lyrics-from-a-file) by hand.
-:::

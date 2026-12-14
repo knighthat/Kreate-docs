@@ -9,16 +9,29 @@ description: "Theme, contrast, language, layout options, custom fonts and the ap
 
 ## Theme
 
+**Theme** opens a page that shows every theme in its own colors. Hold a row to read what it does;
+the Settings row describes the one picked.
+
 | Theme | Colors |
 |-------|--------|
 | **Thumbnail** (default) | Built from the cover of the song playing; light or dark follows the system. With nothing playing, album and playlist pages take their own cover's colors. |
-| **System** | Follows the system's light or dark mode |
-| **Wallpaper** | Follows the system's mode, with colors from your wallpaper (Android 12+) |
-| **Light** / **Dark** | Always light or dark |
-| **Light dynamic** / **Dark dynamic** | Always light or dark, with colors from your wallpaper |
-| **Pitch black** | White text and accents on a black screen |
+| **Thumbnail light** / **Thumbnail dark** | The same cover colors, always light or dark |
+| **System** | Pitch white or pitch black, following the system |
+| **Light** / **Dark** | Always pitch white or pitch black |
+| **Wallpaper** | Colors from your wallpaper, light or dark following the system (Android 12+) |
+| **Wallpaper light** / **Wallpaper dark** | Colors from your wallpaper, always light or dark (Android 12+) |
+| **Presets** | One of the ready-made color schemes below |
 
-**Contrast**: Normal (default), Medium or High.
+### Presets
+
+With **Presets** picked, a **Presets** row appears under **Theme**. It offers Ember, Lagoon,
+Amethyst, Tangerine, Indigo, Bubblegum, Peacock, Neon, Blush and Violet, each light or dark. The
+switch at the top picks **Auto** (follows the system), **Light** or **Dark**.
+
+### Contrast
+
+The **Contrast** slider goes from Normal (default) through Medium to High. Wallpaper themes and
+presets have no contrast levels, so the slider is locked for them.
 
 ## Language
 

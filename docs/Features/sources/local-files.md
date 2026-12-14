@@ -43,5 +43,5 @@ where track numbers were. Long press **Reorder** to reset to the album's own ord
 ## Limits
 
 - Device songs can't be shared (there's no link).
-- Lyrics embedded in files, or `.lrc` files next to them, aren't read yet; lyrics come from the
-  [online lyrics sources](../playback/lyrics.md).
+- `.lrc` files next to songs aren't read by themselves. Lyrics stored in a file's tags are; see
+  [Lyrics in your music files](../playback/lyrics.md#lyrics-in-your-music-files).

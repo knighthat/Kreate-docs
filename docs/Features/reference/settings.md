@@ -53,7 +53,7 @@ Every settings page and what's on it; tap a section to read about it. Settings b
 
 | Section | Settings |
 |---------|----------|
-| [Theme](../customization/appearance.md#theme) | Theme, Contrast |
+| [Theme](../customization/appearance.md#theme) | Theme, Presets (with the Presets theme), Contrast |
 | [Language](../customization/appearance.md#language) | Language, Translate this language, Request new language |
 | [Layout](../customization/appearance.md#layout) | Icon only, Playlist initial, Binary units |
 | [Font](../customization/appearance.md#font) | App font, Lyrics font |

@@ -26,14 +26,13 @@ A fresh install of Kreate opens the setup wizard. Its **Import** step brings you
 ![Step 3, Restore a backup: tap it and choose the migration file you exported from the old app.](./img/1-setup-wizard/03-restore.webp)
 ![Step 4, Pick the migration file: open the folder you saved it to and tap the Kreate_migration zip file.](./img/1-setup-wizard/04-pick-file.webp)
 ![Step 5, Backup ready: the file is checked and kept, and restored once setup finishes. Tap Next.](./img/1-setup-wizard/05-backup-ready.webp)
-![Step 6, Sign in (optional): sign in to YouTube Music or an OpenSubsonic server, or tap Next to skip.](./img/1-setup-wizard/06-sign-in.webp)
-![Step 7, Choose your settings: the old app settings are not imported, so pick a profile name, theme and stream quality.](./img/1-setup-wizard/07-basic-settings.webp)
-![Step 8, Finish the setup: read the terms and tap Start listening. Kreate restarts and imports your library.](./img/1-setup-wizard/08-finish.webp)
+![Step 6, Sign in (optional): sign in to YouTube Music, an OpenSubsonic or a Jellyfin server, or tap Next to skip.](./img/1-setup-wizard/06-sign-in.webp)
+![Step 7, Finish the setup: read the terms and tap Start listening. Kreate restarts and imports your library.](./img/1-setup-wizard/08-finish.webp)
 
 </div>
 
-The old app's settings aren't imported, so step 7 is where you pick a profile name, theme and
-stream quality. Leave the name empty to keep *Default*.
+The old app's settings aren't imported. Pick the stream quality under each source on step 6; the
+theme and everything else are in **Settings** afterwards.
 
 ### From Settings
 

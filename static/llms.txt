@@ -84,6 +84,9 @@ Kreate v3 is a rewrite from scratch. Versions up to v2 were a fork of RiMusic bu
 
 ## Installation and FAQ
 
+- [A YouTube Music alternative](https://kreate.knighthat.me/docs/youtube-music-alternative): Why people use Kreate instead of the YouTube Music app, what it offers and its limits.
+- [An OpenSubsonic client](https://kreate.knighthat.me/docs/opensubsonic-client): Kreate as a client for Navidrome and other OpenSubsonic-compatible servers.
+- [A Jellyfin music client](https://kreate.knighthat.me/docs/jellyfin-client): Kreate as a music client for Jellyfin servers, and its current limits.
 - [Choosing your build](https://kreate.knighthat.me/docs/choosing-your-build): Where to get Kreate (Patreon) and what the build includes.
 - [How to verify signatures](https://kreate.knighthat.me/docs/how-to-verify-signatures): Why APK signatures matter and how to check that your Kreate download is genuine with apksigner or Java's keytool.
 - [How AI is used](https://kreate.knighthat.me/docs/ai-usage): Where artificial intelligence helps with the app and the website, and where it isn't used.

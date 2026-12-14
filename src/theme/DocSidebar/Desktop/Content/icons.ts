@@ -62,6 +62,7 @@ import {
   SlidersHorizontalIcon,
   SmartPhone01Icon,
   SparklesIcon,
+  StarIcon,
   SubtitleIcon,
   Tablet01Icon,
   ThumbsUpIcon,
@@ -77,6 +78,7 @@ import { JellyfinIcon, OpenSubsonicIcon } from './customIcons';
 export const CATEGORY_ICONS: Record<string, IconSvgElement> = {
   Installation: Download04Icon,
   'Getting started': Rocket01Icon,
+  'Why Kreate': StarIcon,
   Features: SparklesIcon,
   'Music sources': Database01Icon,
   Library: LibraryIcon,
@@ -96,6 +98,10 @@ export const DOC_ICONS: Record<string, IconSvgElement> = {
   'how-to-verify-signatures': SecurityCheckIcon,
   'ai-usage': AiBrain01Icon,
   credits: FavouriteIcon,
+
+  'Why-Kreate/youtube-music-alternative': YoutubeIcon,
+  'Why-Kreate/opensubsonic-client': OpenSubsonicIcon,
+  'Why-Kreate/jellyfin-client': JellyfinIcon,
 
   'Installation/choosing-your-build': CheckListIcon,
   'Installation/installing-the-apk': SmartPhone01Icon,

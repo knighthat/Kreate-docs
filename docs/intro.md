@@ -15,6 +15,11 @@ Kreate is a music player for Android that puts three kinds of music in **one lib
 Songs from every source sit side by side in the same lists, play in the same queue and count
 toward the same history and statistics.
 
+Coming from another app or running your own server? See Kreate as a
+[YouTube Music alternative](./Why-Kreate/youtube-music-alternative.md), an
+[OpenSubsonic client](./Why-Kreate/opensubsonic-client.md) and a
+[Jellyfin music client](./Why-Kreate/jellyfin-client.md).
+
 <div className="screens">
 
 ![Full player](./Features/img/player.webp) ![Songs tab](./Features/img/songs.webp) ![Lyrics](./Features/img/lyrics.webp)

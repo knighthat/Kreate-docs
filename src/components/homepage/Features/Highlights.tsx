@@ -84,18 +84,18 @@ const HIGHLIGHTS: Highlight[] = [
     description: 'Time listened, top songs, albums and artists, and charts for any of them.',
   },
   {
-    key: 'musicbrainz',
-    title: 'MusicBrainz details',
-    to: '/docs/features/library/details',
-    icon: 'simple-icons:musicbrainz',
-    description: 'First release, ISRCs, genres, releases and links for songs, albums and artists.',
+    key: 'listenbrainz',
+    title: 'ListenBrainz',
+    to: '/docs/features/integrations/listenbrainz',
+    icon: 'mdi:headphones',
+    description: 'Add what you play to your ListenBrainz history, from every source you choose. Listens made offline are kept and sent later.',
   },
   {
-    key: 'sharing',
-    title: 'Sharing',
-    to: '/docs/features/integrations/open-with-and-links#sharing',
-    icon: 'mdi:share-variant',
-    description: 'Share YouTube links, OpenSubsonic share links, or the local file itself.',
+    key: 'song-recognition',
+    title: 'Song recognition',
+    to: '/docs/features/library/song-recognition',
+    icon: 'simple-icons:shazam',
+    description: 'Hear a song you don\'t know? Hold the Songs tab and Kreate tells you what\'s playing around you, ready to play.',
   },
 ];
 

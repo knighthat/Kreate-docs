@@ -76,7 +76,7 @@ import {
   YoutubeIcon,
 } from '@hugeicons/core-free-icons';
 import type { IconSvgElement } from '@hugeicons/react';
-import { JellyfinIcon, OpenSubsonicIcon } from './customIcons';
+import { JellyfinIcon, OpenSubsonicIcon } from '@site/src/components/CustomIcons';
 
 export const CATEGORY_ICONS: Record<string, IconSvgElement> = {
   Installation: Download04Icon,

@@ -1,8 +1,9 @@
-import type { ReactNode } from 'react';
+import type { ReactElement, ReactNode } from 'react';
 import clsx from 'clsx';
 import { Icon } from '@Iconify';
 import Link from '@docusaurus/Link';
 
+import { OpenSubsonicLogo } from '@site/src/components/CustomIcons/OpenSubsonicLogo';
 import styles from './styles.module.css';
 import Highlights from './Highlights';
 
@@ -11,10 +12,13 @@ type Source = {
   /** Stable React key; titles are translated. */
   key: string
   title: string
-  icon: string
+  /** An Iconify name ('mdi:…'), or a ready-made element such as an official logo. */
+  icon: string | ReactElement
   points: string[]
   /** Doc the card links to. */
   to: string
+  /** The "more to come" card: dashed and twice as wide, to fill the last row. */
+  upcoming?: boolean
 };
 
 const SOURCES: Source[] = [
@@ -32,10 +36,20 @@ const SOURCES: Source[] = [
     key: 'opensubsonic',
     title: 'OpenSubsonic server',
     to: '/docs/features/sources/opensubsonic',
-    icon: 'mdi:server-network',
+    icon: <OpenSubsonicLogo />,
     points: [
       'Connect to your own music server',
       'Works with OpenSubsonic-compatible servers',
+    ],
+  },
+  {
+    key: 'jellyfin',
+    title: 'Jellyfin server',
+    to: '/docs/features/sources/jellyfin',
+    icon: 'simple-icons:jellyfin',
+    points: [
+      'Stream the music on your Jellyfin server',
+      'Favorites, playlists and instant mix',
     ],
   },
   {
@@ -48,14 +62,25 @@ const SOURCES: Source[] = [
       'No internet connection needed',
     ],
   },
+  {
+    key: 'more',
+    title: 'More to come',
+    to: '/docs/features/sources/overview',
+    icon: 'mdi:plus-circle-outline',
+    upcoming: true,
+    points: [
+      'New sources are on the way',
+      'Each one joins the same library',
+    ],
+  },
 ];
 
-function SourceCard( { title, icon, points, to }: Source ): ReactNode {
+function SourceCard( { title, icon, points, to, upcoming }: Source ): ReactNode {
   return(
-    <Link to={to} className={styles.card}>
+    <Link to={to} className={clsx(styles.card, upcoming && styles.upcoming)}>
       <div className={styles.cardTop}>
         <span className={styles.iconBadge}>
-          <Icon icon={icon} />
+          {typeof icon === 'string' ? <Icon icon={icon} /> : icon}
         </span>
       </div>
 

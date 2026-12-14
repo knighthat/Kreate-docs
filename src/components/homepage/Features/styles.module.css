@@ -5,10 +5,36 @@
   font-weight: 800;
 }
 
+/*
+ * 3 columns on desktop, 2 on tablets, 1 on phones. With 5 cards, the "more to come" card spans
+ * 2 columns so the last row is full in both the 3- and 2-column layouts.
+ */
 .sources {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  grid-template-columns: 1fr;
   gap: 1.5rem;
+}
+
+@media (min-width: 600px) {
+  .sources {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .upcoming {
+    grid-column: span 2;
+  }
+}
+
+@media (min-width: 997px) {
+  .sources {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.upcoming {
+  border-style: dashed;
+  box-shadow: none;
+  background: transparent;
 }
 
 .card {

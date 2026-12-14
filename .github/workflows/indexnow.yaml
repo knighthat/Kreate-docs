@@ -1,0 +1,50 @@
+name: IndexNow
+
+
+on:
+  # Vercel reports each deployment to GitHub; run once production is live.
+  deployment_status:
+
+  # Manual run: submit every page in the sitemap, not only the changed ones.
+  workflow_dispatch:
+
+
+# One submission at a time, so the saved sitemap stays in order.
+concurrency:
+  group: indexnow
+  cancel-in-progress: false
+
+
+jobs:
+  submit:
+    name: Submit changed pages
+    runs-on: ubuntu-latest
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.deployment_status.state == 'success' &&
+       github.event.deployment.environment == 'Production')
+
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+
+      # The sitemap from the last run, to tell which pages changed since.
+      # Cache entries can't be overwritten, so each run saves a new one and the newest is restored.
+      - name: Restore last submitted sitemap
+        uses: actions/cache/restore@v4
+        with:
+          path: .indexnow/sitemap.json
+          key: indexnow-${{ github.run_id }}
+          restore-keys: indexnow-
+
+      - name: Submit to IndexNow
+        run: python .github/scripts/indexnow.py .indexnow/sitemap.json ${{ github.event_name == 'workflow_dispatch' && '--all' || '' }}
+
+      - name: Save submitted sitemap
+        uses: actions/cache/save@v4
+        with:
+          path: .indexnow/sitemap.json
+          key: indexnow-${{ github.run_id }}

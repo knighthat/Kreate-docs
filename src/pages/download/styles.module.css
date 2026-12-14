@@ -32,6 +32,16 @@
   height: auto;
 }
 
+/* Infima's tables scroll by themselves; the wrapper keeps the page from scrolling sideways on phones. */
+.tableWrap {
+  overflow-x: auto;
+  margin-block-end: 1rem;
+}
+
+.tableWrap table {
+  margin-block-end: 0;
+}
+
 .switching {
   margin-block-start: 3rem;
 }

@@ -57,7 +57,6 @@ import {
   Rocket01Icon,
   Search01Icon,
   SecurityCheckIcon,
-  ServerStack01Icon,
   Settings01Icon,
   Settings02Icon,
   SlidersHorizontalIcon,
@@ -73,6 +72,7 @@ import {
   YoutubeIcon,
 } from '@hugeicons/core-free-icons';
 import type { IconSvgElement } from '@hugeicons/react';
+import { JellyfinIcon, OpenSubsonicIcon } from './customIcons';
 
 export const CATEGORY_ICONS: Record<string, IconSvgElement> = {
   Installation: Download04Icon,
@@ -107,7 +107,8 @@ export const DOC_ICONS: Record<string, IconSvgElement> = {
   'Features/sources/overview': Compass01Icon,
   'Features/sources/local-files': Folder01Icon,
   'Features/sources/youtube-music': YoutubeIcon,
-  'Features/sources/opensubsonic': ServerStack01Icon,
+  'Features/sources/opensubsonic': OpenSubsonicIcon,
+  'Features/sources/jellyfin': JellyfinIcon,
   'Features/sources/proxy': Globe02Icon,
 
   'Features/library/home': Home01Icon,

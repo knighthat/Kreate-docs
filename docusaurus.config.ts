@@ -26,14 +26,51 @@ const footerIcon = (file: string) =>
         .replace('<svg', '<svg width="1.1em" height="1.1em" aria-hidden="true" style="vertical-align:-0.2em;margin-right:0.25em"'))
     .trim();
 
+const SITE_URL = `https://${APP_NAME.toLowerCase()}.${OWNER}.me`;
+
+// Structured data so search engines know this site is about an Android app.
+// No `offers` yet: during the beta, builds are on Patreon. Once it's free for everyone, add
+// `offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }` (Google wants it for app rich results).
+// Add each new platform to `operatingSystem` (a comma-separated list) as it ships.
+const STRUCTURED_DATA = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'SoftwareApplication',
+    name: APP_NAME,
+    alternateName: `${APP_NAME} Music`,
+    description: 'Open-source music player and YouTube Music alternative that plays YouTube Music, Jellyfin, any OpenSubsonic-compatible server and local audio files from one library.',
+    applicationCategory: 'MultimediaApplication',
+    applicationSubCategory: 'Music player',
+    operatingSystem: 'Android',
+    url: SITE_URL,
+    image: `${SITE_URL}/img/social-card.webp`,
+    screenshot: `${SITE_URL}/img/screenshots/01-player.webp`,
+    license: 'https://www.gnu.org/licenses/gpl-3.0.html',
+    author: { '@type': 'Person', name: OWNER, url: `${GITHUB_URL}/${OWNER}` },
+    sameAs: [`${GITHUB_URL}/${APP_REPO_PATH}`],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: APP_NAME,
+    url: SITE_URL,
+  },
+];
+
 const config: Config = {
   staticDirectories: ['static', GENERATED_STATIC_DIR],
   title: APP_NAME,
-  tagline: 'Music your way',
+  tagline: 'Open-source music player',
+
+  headTags: STRUCTURED_DATA.map(data => ({
+    tagName: 'script',
+    attributes: { type: 'application/ld+json' },
+    innerHTML: JSON.stringify(data),
+  })),
   favicon: 'img/favicon.ico',
 
   // Set the production url of your site here
-  url: `https://${APP_NAME.toLowerCase()}.${OWNER}.me`,
+  url: SITE_URL,
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
   baseUrl: '/',
@@ -87,6 +124,10 @@ const config: Config = {
   themeConfig: {
     // Replace with your project's social card
     image: 'img/social-card.webp',
+    metadata: [
+      { name: 'twitter:card', content: 'summary_large_image' },
+      { property: 'og:site_name', content: APP_NAME },
+    ],
     navbar: {
       title: APP_NAME,
       logo: {

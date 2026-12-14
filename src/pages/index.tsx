@@ -14,10 +14,13 @@ import { APP_NAME } from '@site/constants';
 
 export default function Home(): ReactNode {
   // Set via <Head> because Layout's `title` always appends " | <site title>".
-  const TITLE = `${APP_NAME} | Music app`;
+  // Lead with the phrases people search for: "YouTube Music alternative", "Android music player".
+  // Android is the only platform for now; drop it from the title once there are others.
+  const TITLE = `${APP_NAME}: Open-Source Music Player & YouTube Music Alternative for Android`;
+  const DESCRIPTION = `${APP_NAME} is an open-source music player, on Android today. Stream YouTube Music, Jellyfin, any OpenSubsonic-compatible server and your local files from one library, with offline downloads and synced lyrics.`;
 
   return (
-    <Layout description='Feature-rich & customizable music player'>
+    <Layout description={DESCRIPTION}>
       <Head>
         <title>{TITLE}</title>
         <meta property="og:title" content={TITLE} />

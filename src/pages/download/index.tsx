@@ -35,7 +35,7 @@ export default function Download(): ReactNode {
   return (
     <Layout
       title='Download'
-      description={`Where you can download ${APP_NAME} from.`}
+      description={`Download ${APP_NAME}, the open-source music player and YouTube Music alternative for Android.`}
     >
       <main className={clsx('container', styles.page)}>
         <h1>Download {APP_NAME}</h1>

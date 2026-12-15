@@ -135,7 +135,7 @@ const config: Config = {
         src: 'img/logo_transparent.svg',
       },
       items: [
-        { type: 'docSidebar', sidebarId: 'docSidebar', label: 'Docs', position: 'left' },
+        { type: 'docSidebar', sidebarId: 'docSidebar', label: 'Documentation', position: 'left' },
         { label: 'Blog', position: 'left', to: 'blog' },
         // Release posts have their own section (/releases); the navbar goes to GitHub.
         { label: 'Releases', position: 'left', href: `${GITHUB_URL}/${APP_REPO_PATH}/releases` },

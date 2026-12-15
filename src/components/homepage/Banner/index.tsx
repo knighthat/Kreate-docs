@@ -1,6 +1,7 @@
 import clsx from 'clsx';
 import type { ReactNode } from 'react';
 import Link from '@docusaurus/Link';
+import { Icon } from '@Iconify';
 
 import styles from './styles.module.css'
 import { InlineBadges } from '@site/src/components/DownloadBadges';
@@ -36,10 +37,10 @@ export default function Banner(): ReactNode {
           </h1>
           <div className={styles.actions}>
             <Link className='button button--primary button--lg' to='/docs'>
-              Read docs
+              Documentation
             </Link>
-            <Link className={clsx('button button--outline button--lg', styles.action)} to='/download'>
-              More downloads
+            <Link className={clsx('button button--lg', styles.action)} to='/download'>
+              More downloads <Icon icon='mdi:arrow-right' className={styles.arrow} aria-hidden='true' />
             </Link>
           </div>
           <InlineBadges className={styles.badges} />

@@ -72,25 +72,37 @@
   height: auto;
 }
 
-/* "Read docs" + "More downloads", side by side above the badges. */
+/* "Documentation" + "More downloads", side by side above the badges. */
 .actions {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   gap: 0.75rem;
   margin-bottom: 1.5rem;
 }
 
-/* White outline so it reads on the dark hero in both themes. */
+/* Borderless secondary link, white so it reads on the dark hero in both themes. */
 .action {
-  --ifm-button-border-color: rgba(255, 255, 255, 0.7);
-  --ifm-button-color: #fff;
+  border: none;
+  background: transparent;
   color: #fff;
+  /* Slightly smaller than the large "Documentation" button beside it. */
+  font-size: 1rem;
 }
 
 .action:hover {
-  --ifm-button-border-color: #fff;
-  --ifm-button-background-color: rgba(255, 255, 255, 0.12);
-  color: #fff;
+  color: var(--ifm-color-primary-lightest);
+}
+
+.arrow {
+  display: inline-block;
+  vertical-align: -0.15em;
+  margin-left: 0.25rem;
+  transition: transform var(--ifm-transition-fast) var(--ifm-transition-timing-default);
+}
+
+.action:hover .arrow {
+  transform: translateX(3px);
 }
 
 .previews {

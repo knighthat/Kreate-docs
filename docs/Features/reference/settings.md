@@ -46,7 +46,7 @@ Every settings page and what's on it; tap a section to read about it. Settings b
 | [Buffering](../playback/playback-settings.md#buffering) | Load ahead, Load before playing, Keep what was played |
 | [Sleep timer](../playback/sleep-timer.md#settings) | Remove button, Add button |
 | [History](../account/history.md) | Pause history, Minimum play time |
-| [Lyrics](../playback/lyrics.md#settings) | Lyrics source, Preferred timing, Always fetch lyrics, Text size |
+| [Lyrics](../playback/lyrics.md#settings) | Lyrics source, Preferred timing, Always fetch lyrics, Add paddings to lyrics, Centered lyrics, Text size |
 | [Android Auto](../integrations/android-auto.md) | Tapping an album / an artist / a playlist, Voice search |
 
 ## UI

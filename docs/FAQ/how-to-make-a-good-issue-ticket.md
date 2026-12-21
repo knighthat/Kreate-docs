@@ -186,7 +186,7 @@ See [Logs and crash reports](/docs/features/reference/logs-and-crashes).
 
 - **Bug or playback issue**: set **Log level** to *Debug* under **Settings → General → Logging**
   and make the problem happen again. Then tap **Copy** and paste the log into the form, or
-  **Export** and attach the zip for a long session.
+  **Export** and attach the file for a long session.
 - **Crash**: the form needs the whole text from the crash screen, or the exported crash log.
 
 :::warning[Crash log]

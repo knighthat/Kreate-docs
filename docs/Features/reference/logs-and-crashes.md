@@ -18,11 +18,14 @@ them.
 | **Rollover size** | 1 MiB | A new file starts once the current one is this big |
 | **Keep** | 5 | Older files kept besides the current one |
 | **Delete crash logs after** | 30 days | Crash logs this old are deleted when the app starts |
-| **Export** | | Save the log files as a zip |
+| **Export** | | Save the latest log file, as a `.log` text file |
 | **Copy** | | Copy the latest part of the log |
 
 To report a problem, set the log level to **Debug**, make the problem happen again, then **Export**
 or **Copy**.
+
+Both put a few lines above the log, the same as on a crash log: the time, the app's version, your
+Android version, your device and its processor types (ABIs).
 
 Passwords, tokens, cookies and addresses with sign-in details are removed before anything is
 written.

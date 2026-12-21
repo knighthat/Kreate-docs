@@ -36,7 +36,7 @@ Background vocals show as their own lines when the source marks them.
 
 | Source | Timing it usually has | Builds |
 |--------|-----------------------|--------|
-| **LRCLIB** (default) | Plain text or line by line | All |
+| **LRCLIB** (default) | Plain text or line by line, word by word for some songs | All |
 | **Better Lyrics** | Mostly word by word | GitHub, Patreon |
 | **LyricsPlus** | Mostly word by word | GitHub, Patreon |
 | **YouTube Music** | Plain text, for YouTube Music songs | All |
